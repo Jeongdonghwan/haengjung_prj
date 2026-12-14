@@ -60,7 +60,7 @@ def request(p):
     user = (f"키워드: {kw}\n슬러그: {p['slug']}\n주제 묶음: {p['service']}\n이 쪽의 사실:\n{facts(p)}\n"
             f"h1sub 글자 수: 공백 포함 {max(6, mx - 7)}~{mx - 3}자 (넘으면 미달 — 쓰고 나서 한 글자씩 세어 볼 것)\n글의 각도: {ANGLES[(p['n'] * 7 + len(kw)) % len(ANGLES)]}\n\n"
             f"위 키워드의 글 한 편을 JSON 으로 써 주세요. 꼭 지킬 것: 절은 7개 또는 8개(9개 금지), 절마다 4~5문장으로 채워 전체가 공백 빼고 1,900자 안팎(1,700자 미만은 미달), "
-            + (f"절 제목 가운데 4개 이상(첫 절과 마지막 절 포함)에 '{kw}' 를 글자 그대로, " if p.get('h2') == 'kw' else f"첫 절과 마지막 절 제목에만 '{kw}' 를 글자 그대로(나머지 절 제목에는 키워드 전체를 넣지 않는다), ")
+            + (f"절 제목 가운데 5개(첫째·둘째·셋째·넷째 절과 마지막 절)에 '{kw}' 를 글자 그대로 넣을 것 — 4개 미만이면 미달이니 다 쓰고 세어 볼 것, " if p.get('h2') == 'kw' else f"첫 절과 마지막 절 제목에만 '{kw}' 를 글자 그대로(나머지 절 제목에는 키워드 전체를 넣지 않는다), ")
             + f"마지막 절 본문에 전화 {PHONE}, FAQ 답은 2문장 이상이고 첫 문장은 14자 이상의 온전한 문장('네, 가능합니다.' 같은 짧은 답 금지). 질문형 절 제목은 물음표로 끝낼 것.")
     return dict(model=MODEL, max_tokens=8000, output_config={'effort': EFFORT},
                 system=[{'type': 'text', 'text': (ROOT / 'scripts/write_brief.md').read_text(encoding='utf-8'), 'cache_control': {'type': 'ephemeral'}}],
@@ -99,9 +99,11 @@ def check(p, d):
     allt = ' '.join([d['lead'], d['summary']] + [s['p'] for s in S] + [q['a'] for q in d['faq']])
     n = len(re.sub(r'\s', '', allt))
     if not 1300 <= n <= 2300: bad.append(f'글자 {n}')
+    ss = [x.strip() for x in re.split(r'(?<=[.다요?])\s+', allt) if len(x.strip()) >= 20]
+    if len(ss) != len(set(ss)): bad.append('같은 문장 두 번')   # x_info.py 3번과 같은 기준(2026-12-15)
     k = ' '.join([d['summary']] + [s['h'] + ' ' + s['p'] for s in S] + [q['q'] + ' ' + q['a'] for q in d['faq']]).count(kw)
     if not 2 <= k <= 20: bad.append(f'키워드 {k}회')
-    m = BAN.search(json.dumps(d, ensure_ascii=False))
+    m = BAN.search(json.dumps(d, ensure_ascii=False).replace(kw, ''))   # 키워드 자체에 든 말(예: '음주운전 검찰송치')은 금지어로 보지 않는다
     if m: bad.append(f'금지어 {m.group(0)}')
     if PHONE not in S[-1]['p']: bad.append('끝 절에 전화 없음')
     return bad, n
