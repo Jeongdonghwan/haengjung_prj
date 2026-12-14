@@ -31,15 +31,16 @@ export default function CityPage({ params }: { params: { city: string } }) {
   const below = SIDO.includes(c) ? openCities(c).filter((x) => x !== c) : [];
   const url = cityEncodedPath(c);
   const r = regionOf(c);
+  const up = sido && sido !== c && openCities().includes(sido) ? sido : '';   // 경로 §5-8: 홈 › 시·도 › 시 ('지역별' 칸 없음)
 
   return (
     <main>
       <JsonLd data={[
-        breadcrumbJsonLd([{ name: '홈', path: '/' }, { name: '지역별', path: '/area/' }, { name: `${c} 음주운전`, path: url }]),
+        breadcrumbJsonLd([{ name: '홈', path: '/' }, ...(up ? [{ name: `${up} 음주운전`, path: cityEncodedPath(up) }] : []), { name: `${c} 음주운전`, path: url }]),
         itemListJsonLd(pages.map((p) => ({ name: p.kw, path: pageEncodedPath(p) }))),
       ]} />
       <PhotoTop className="page-hero">
-        <nav className="crumbs" aria-label="경로"><Link href="/" prefetch={false}>홈</Link><span>/</span><Link href="/area/" prefetch={false}>지역별</Link>{sido !== c && <><span>/</span><Link href={cityPath(sido)} prefetch={false}>{sido}</Link></>}</nav>
+        <nav className="crumbs" aria-label="경로"><Link href="/" prefetch={false}>홈</Link>{up && <><span>/</span><Link href={cityPath(up)} prefetch={false}>{up}</Link></>}</nav>
         <h1 className="page-title">{c} 음주운전 면허취소 구제</h1>
         <p className="page-lead">{c}에 주소를 둔 운전자의 면허 처분과 구제 절차를 주제별로 나눠 적었습니다.</p>
         <Actions />

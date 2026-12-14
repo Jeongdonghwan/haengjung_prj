@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { OPEN_PAGES, getPage, pagePath, pageEncodedPath, cityPath, cityEncodedPath, related } from '../../lib/data';
+import { OPEN_PAGES, getPage, pagePath, pageEncodedPath, cityPath, cityEncodedPath, related, openCities } from '../../lib/data';
 import { ray, SVC, SVC_ORDER } from '../../lib/compose';
 import { BANDS, BAN_ROWS } from '../../lib/svc';
 import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd, serviceJsonLd, webPageJsonLd } from '../../lib/jsonld';
-import { BRAND, UPDATED, shareMeta } from '../../lib/site';
+import { BRAND, OFFICE, UPDATED, shareMeta } from '../../lib/site';
 import { pickCases } from '../../lib/photos';
 import { Actions, CaseCard, CaseNote, IconArrow, Inquiry, JsonLd, PhotoTop } from '../../components/Common';
 
@@ -41,18 +41,20 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
   const heads = p.place ? [`${p.place} 다른 주제`, `${p.sido} 다른 지역`, '넓은 지역에서 보기'] : p.unit === '수치' ? ['가까운 수치', '수치·단속 주제', '지역별 음주운전 수치'] : ['같은 주제', '다른 주제', '함께 찾는 페이지'];
   const groups = [rel.samePlace.slice(0, 5), rel.sameCity.slice(0, 5), rel.otherCities.slice(0, 4)].map((items, i) => ({ h: heads[i], items })).filter((g) => g.items.length);
   const relList = groups.flatMap((g) => g.items).map((x) => ({ name: x.kw, path: pageEncodedPath(x) }));
+  // 경로(composer-patterns §5-8, 2026-12-15): 지역 쪽은 홈 › 시·도 › 시 › 키워드 — 계층을 건너뛰지 않고 '지역' 칸을 두지 않는다. 지역 없는 쪽은 홈 › 주제 › 키워드
+  const up = p.city && p.sido && p.sido !== p.city && openCities().includes(p.sido) ? p.sido : '';
+  const crumbs = p.city
+    ? [...(up ? [{ name: `${up} 음주운전`, label: up, path: cityEncodedPath(up), href: cityPath(up) }] : []), { name: `${p.city} 음주운전`, label: p.city, path: cityEncodedPath(p.city), href: cityPath(p.city) }]
+    : [{ name: r.svc.name, label: r.svc.name, path: `/service/${encodeURIComponent(p.service)}/`, href: `/service/${p.service}/` }];
+  // 소제목 실험(build_pages.py h2): 'q' 묶음은 고정 소제목에도 키워드를 넣지 않는다
+  const kwH = p.h2 === 'q' ? '' : `${p.kw} `;
 
   return (
     <main>
       <JsonLd
         data={[
-          breadcrumbJsonLd([
-            { name: '홈', path: '/' },
-            { name: r.svc.name, path: `/service/${encodeURIComponent(p.service)}/` },
-            ...(p.city ? [{ name: `${p.city} 음주운전`, path: cityEncodedPath(p.city) }] : []),
-            { name: p.kw, path },
-          ]),
-          webPageJsonLd({ name: r.title, description: r.description, path }),
+          breadcrumbJsonLd([{ name: '홈', path: '/' }, ...crumbs, { name: p.kw, path }]),
+          webPageJsonLd({ name: r.title, description: r.description, path, author: true }),
           serviceJsonLd({ name: p.kw, type: r.svc.name, description: r.description, path, area: p.place || '대한민국' }),
           faqJsonLd(r.faq),
           itemListJsonLd(relList.length ? relList : SVC_ORDER.map((k) => ({ name: SVC[k].name, path: `/service/${encodeURIComponent(k)}/` }))),
@@ -61,7 +63,7 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
 
       <PhotoTop className="hero" alt={`${p.kw} 상담 - ${BRAND}`}>
         <nav className="crumbs" aria-label="경로">
-          <Link href="/" prefetch={false}>홈</Link><span>/</span><Link href={`/service/${p.service}/`} prefetch={false}>{r.svc.name}</Link>{p.city && <><span>/</span><Link href={cityPath(p.city)} prefetch={false}>{p.city}</Link></>}
+          <Link href="/" prefetch={false}>홈</Link>{crumbs.map((c) => <span key={c.href} className="crumb"><span>/</span><Link href={c.href} prefetch={false}>{c.label}</Link></span>)}
         </nav>
         <p className="eye">{r.cat}</p>
         <h1 className="ray-h1"><span>{p.kw}</span>{r.h1sub && <>{' '}<span className="hero-sub">{r.h1sub}</span></>}</h1>
@@ -71,7 +73,7 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
 
       <div className="wrap">
         <section className="answer" data-reveal>
-          <h2>{p.kw} 핵심 요약</h2>
+          <h2>{kwH}핵심 요약</h2>
           <p>{r.summary}</p>
           <dl>{r.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
         </section>
@@ -108,14 +110,14 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
         </section>
 
         <section className="ray-faq" id="faq">
-          <h2>{p.kw} 자주 묻는 질문</h2>
+          <h2>{kwH}자주 묻는 질문</h2>
           <div className="faq">
             {r.faq.map((f) => <details key={f.q} open data-reveal><summary>{f.q}<i /></summary><p>{f.a}</p></details>)}
           </div>
         </section>
 
         <section className="ray-rel">
-          <h2>{p.kw} 관련 안내</h2>
+          <h2>{kwH}관련 안내</h2>
           <div className="related">
             {groups.map((g) => <div key={g.h}><h3>{g.h}</h3><ul>{g.items.map((x) => <li key={x.slug}><Link href={pagePath(x)} prefetch={false}>{x.kw}<IconArrow /></Link></li>)}</ul></div>)}
             <div><h3>구제 안내</h3><ul>
@@ -127,7 +129,7 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
               <li><Link href="/about/" prefetch={false}>{BRAND} 소개<IconArrow /></Link></li>
             </ul></div>
           </div>
-          <p className="x-updated">최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></p>
+          <p className="x-updated">작성·검토 <Link href="/about/" prefetch={false}>대표 행정사 {OFFICE.ceo}</Link> · 최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></p>
         </section>
       </div>
 

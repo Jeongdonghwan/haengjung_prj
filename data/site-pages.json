@@ -16,7 +16,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 2,
@@ -35,7 +36,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 3,
@@ -53,7 +55,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 4,
@@ -72,7 +75,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 5,
@@ -90,7 +94,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 6,
@@ -109,7 +114,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 7,
@@ -127,7 +133,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 8,
@@ -145,7 +152,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 9,
@@ -164,7 +172,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 10,
@@ -182,7 +191,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 11,
@@ -200,7 +210,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 12,
@@ -218,7 +229,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 13,
@@ -236,7 +248,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 14,
@@ -255,7 +268,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 15,
@@ -274,7 +288,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 16,
@@ -293,7 +308,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 17,
@@ -311,7 +327,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 18,
@@ -329,7 +346,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 19,
@@ -348,7 +366,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 20,
@@ -367,7 +386,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 21,
@@ -386,7 +406,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 22,
@@ -404,7 +425,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 23,
@@ -422,7 +444,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 24,
@@ -440,7 +463,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 25,
@@ -458,7 +482,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 26,
@@ -476,7 +501,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 27,
@@ -495,7 +521,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 28,
@@ -513,7 +540,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 29,
@@ -532,7 +560,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 30,
@@ -551,7 +580,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 31,
@@ -569,7 +599,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 32,
@@ -587,7 +618,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 33,
@@ -606,7 +638,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 34,
@@ -624,7 +657,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 35,
@@ -643,7 +677,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 36,
@@ -661,7 +696,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 37,
@@ -680,7 +716,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 38,
@@ -699,7 +736,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 39,
@@ -718,7 +756,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 40,
@@ -737,7 +776,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 41,
@@ -756,7 +796,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 42,
@@ -775,7 +816,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 43,
@@ -794,7 +836,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 44,
@@ -812,7 +855,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 45,
@@ -830,7 +874,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 46,
@@ -848,7 +893,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 47,
@@ -867,7 +913,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 48,
@@ -885,7 +932,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 49,
@@ -904,7 +952,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 50,
@@ -922,7 +971,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 51,
@@ -941,7 +991,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 52,
@@ -960,7 +1011,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 53,
@@ -979,7 +1031,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 54,
@@ -998,7 +1051,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 55,
@@ -1017,7 +1071,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 56,
@@ -1035,7 +1090,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 57,
@@ -1053,7 +1109,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 58,
@@ -1071,7 +1128,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 59,
@@ -1090,7 +1148,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 60,
@@ -1109,7 +1168,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 61,
@@ -1128,7 +1188,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 62,
@@ -1147,7 +1208,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 63,
@@ -1165,7 +1227,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 64,
@@ -1183,7 +1246,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 65,
@@ -1202,7 +1266,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 66,
@@ -1221,7 +1286,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 67,
@@ -1240,7 +1306,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 68,
@@ -1259,7 +1326,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 69,
@@ -1277,7 +1345,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 70,
@@ -1295,7 +1364,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 71,
@@ -1314,7 +1384,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 72,
@@ -1332,7 +1403,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 73,
@@ -1350,7 +1422,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 74,
@@ -1369,7 +1442,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 75,
@@ -1388,7 +1462,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 76,
@@ -1407,7 +1482,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 77,
@@ -1426,7 +1502,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 78,
@@ -1445,7 +1522,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 79,
@@ -1464,7 +1542,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 80,
@@ -1483,7 +1562,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 81,
@@ -1501,7 +1581,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 82,
@@ -1519,7 +1600,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 83,
@@ -1538,7 +1620,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 84,
@@ -1557,7 +1640,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 85,
@@ -1575,7 +1659,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 86,
@@ -1594,7 +1679,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 87,
@@ -1612,7 +1698,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 88,
@@ -1631,7 +1718,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 89,
@@ -1650,7 +1738,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 90,
@@ -1669,7 +1758,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 91,
@@ -1687,7 +1777,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 92,
@@ -1706,7 +1797,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 93,
@@ -1724,7 +1816,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 94,
@@ -1743,7 +1836,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 95,
@@ -1762,7 +1856,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 96,
@@ -1781,7 +1876,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 97,
@@ -1799,7 +1895,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 98,
@@ -1817,7 +1914,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 99,
@@ -1835,7 +1933,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 100,
@@ -1853,7 +1952,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 101,
@@ -1871,7 +1971,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "kw"
 },
 {
 "n": 102,
@@ -1889,7 +1990,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 103,
@@ -1907,7 +2009,8 @@
 "prio": 1,
 "wave": 1,
 "parent": "",
-"sido": ""
+"sido": "",
+"h2": "q"
 },
 {
 "n": 104,
@@ -1926,7 +2029,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 105,
@@ -1945,7 +2049,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 106,
@@ -1964,7 +2069,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 50
+"dist": 50,
+"h2": "q"
 },
 {
 "n": 107,
@@ -1983,7 +2089,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 100
+"dist": 100,
+"h2": "kw"
 },
 {
 "n": 108,
@@ -2003,7 +2110,8 @@
 "parent": "",
 "sido": "",
 "dist": 150,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 109,
@@ -2022,7 +2130,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 200
+"dist": 200,
+"h2": "kw"
 },
 {
 "n": 110,
@@ -2042,7 +2151,8 @@
 "parent": "",
 "sido": "",
 "dist": 250,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 111,
@@ -2062,7 +2172,8 @@
 "parent": "",
 "sido": "",
 "dist": 300,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 112,
@@ -2081,7 +2192,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 350
+"dist": 350,
+"h2": "q"
 },
 {
 "n": 113,
@@ -2100,7 +2212,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 400
+"dist": 400,
+"h2": "kw"
 },
 {
 "n": 114,
@@ -2119,7 +2232,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 450
+"dist": 450,
+"h2": "kw"
 },
 {
 "n": 115,
@@ -2138,7 +2252,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 500
+"dist": 500,
+"h2": "q"
 },
 {
 "n": 116,
@@ -2158,7 +2273,8 @@
 "parent": "",
 "sido": "",
 "dist": 550,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 117,
@@ -2177,7 +2293,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 600
+"dist": 600,
+"h2": "kw"
 },
 {
 "n": 118,
@@ -2196,7 +2313,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 650
+"dist": 650,
+"h2": "q"
 },
 {
 "n": 119,
@@ -2216,7 +2334,8 @@
 "parent": "",
 "sido": "",
 "dist": 700,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 120,
@@ -2235,7 +2354,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 750
+"dist": 750,
+"h2": "q"
 },
 {
 "n": 121,
@@ -2254,7 +2374,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 800
+"dist": 800,
+"h2": "q"
 },
 {
 "n": 122,
@@ -2274,7 +2395,8 @@
 "parent": "",
 "sido": "",
 "dist": 850,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 123,
@@ -2294,7 +2416,8 @@
 "parent": "",
 "sido": "",
 "dist": 900,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 124,
@@ -2313,7 +2436,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 950
+"dist": 950,
+"h2": "q"
 },
 {
 "n": 125,
@@ -2332,7 +2456,8 @@
 "wave": 1,
 "parent": "",
 "sido": "",
-"dist": 1000
+"dist": 1000,
+"h2": "q"
 },
 {
 "n": 126,
@@ -2351,7 +2476,8 @@
 "wave": 1,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 127,
@@ -2369,7 +2495,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 128,
@@ -2388,7 +2515,8 @@
 "wave": 1,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 129,
@@ -2407,7 +2535,8 @@
 "wave": 1,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 130,
@@ -2426,7 +2555,8 @@
 "wave": 1,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 131,
@@ -2444,7 +2574,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "kw"
 },
 {
 "n": 132,
@@ -2462,7 +2593,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "kw"
 },
 {
 "n": 133,
@@ -2481,7 +2613,8 @@
 "wave": 1,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 134,
@@ -2499,7 +2632,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "kw"
 },
 {
 "n": 135,
@@ -2518,7 +2652,8 @@
 "wave": 1,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 136,
@@ -2536,7 +2671,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 137,
@@ -2555,7 +2691,8 @@
 "wave": 1,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 138,
@@ -2574,7 +2711,8 @@
 "wave": 1,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 139,
@@ -2593,7 +2731,8 @@
 "wave": 1,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 140,
@@ -2612,7 +2751,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 141,
@@ -2630,7 +2770,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 142,
@@ -2648,7 +2789,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "제주"
+"sido": "제주",
+"h2": "kw"
 },
 {
 "n": 143,
@@ -2667,7 +2809,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 144,
@@ -2686,7 +2829,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 145,
@@ -2705,7 +2849,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 146,
@@ -2724,7 +2869,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 147,
@@ -2743,7 +2889,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 148,
@@ -2761,7 +2908,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 149,
@@ -2779,7 +2927,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 150,
@@ -2797,7 +2946,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 151,
@@ -2816,7 +2966,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 152,
@@ -2834,7 +2985,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 153,
@@ -2852,7 +3004,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 154,
@@ -2870,7 +3023,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 155,
@@ -2888,7 +3042,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 156,
@@ -2906,7 +3061,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 157,
@@ -2924,7 +3080,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 158,
@@ -2942,7 +3099,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 159,
@@ -2960,7 +3118,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 160,
@@ -2978,7 +3137,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 161,
@@ -2996,7 +3156,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 162,
@@ -3015,7 +3176,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 163,
@@ -3034,7 +3196,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 164,
@@ -3052,7 +3215,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 165,
@@ -3070,7 +3234,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 166,
@@ -3088,7 +3253,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 167,
@@ -3107,7 +3273,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 168,
@@ -3126,7 +3293,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 169,
@@ -3144,7 +3312,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 170,
@@ -3163,7 +3332,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 171,
@@ -3182,7 +3352,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 172,
@@ -3201,7 +3372,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 173,
@@ -3219,7 +3391,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 174,
@@ -3237,7 +3410,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 175,
@@ -3255,7 +3429,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 176,
@@ -3273,7 +3448,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 177,
@@ -3292,7 +3468,8 @@
 "wave": 1,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 178,
@@ -3311,7 +3488,8 @@
 "wave": 1,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 179,
@@ -3330,7 +3508,8 @@
 "wave": 1,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 180,
@@ -3348,7 +3527,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 181,
@@ -3366,7 +3546,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 182,
@@ -3384,7 +3565,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 183,
@@ -3403,7 +3585,8 @@
 "wave": 1,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 184,
@@ -3421,7 +3604,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 185,
@@ -3439,7 +3623,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 186,
@@ -3457,7 +3642,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 187,
@@ -3476,7 +3662,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 188,
@@ -3494,7 +3681,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 189,
@@ -3512,7 +3700,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 190,
@@ -3531,7 +3720,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 191,
@@ -3549,7 +3739,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 192,
@@ -3567,7 +3758,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 193,
@@ -3586,7 +3778,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 194,
@@ -3605,7 +3798,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 195,
@@ -3624,7 +3818,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 196,
@@ -3643,7 +3838,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 197,
@@ -3662,7 +3858,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 198,
@@ -3681,7 +3878,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 199,
@@ -3699,7 +3897,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 200,
@@ -3717,7 +3916,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 201,
@@ -3736,7 +3936,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 202,
@@ -3755,7 +3956,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 203,
@@ -3773,7 +3975,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "kw"
 },
 {
 "n": 204,
@@ -3791,7 +3994,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 205,
@@ -3809,7 +4013,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "kw"
 },
 {
 "n": 206,
@@ -3827,7 +4032,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "kw"
 },
 {
 "n": 207,
@@ -3846,7 +4052,8 @@
 "wave": 1,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 208,
@@ -3865,7 +4072,8 @@
 "wave": 1,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 209,
@@ -3884,7 +4092,8 @@
 "wave": 1,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 210,
@@ -3902,7 +4111,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "울산"
+"sido": "울산",
+"h2": "kw"
 },
 {
 "n": 211,
@@ -3921,7 +4131,8 @@
 "wave": 1,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 212,
@@ -3939,7 +4150,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 213,
@@ -3957,7 +4169,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 214,
@@ -3975,7 +4188,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 215,
@@ -3994,7 +4208,8 @@
 "wave": 1,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 216,
@@ -4013,7 +4228,8 @@
 "wave": 1,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 217,
@@ -4032,7 +4248,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 218,
@@ -4050,7 +4267,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 219,
@@ -4069,7 +4287,8 @@
 "wave": 1,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 220,
@@ -4087,7 +4306,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 221,
@@ -4106,7 +4326,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 222,
@@ -4124,7 +4345,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 223,
@@ -4143,7 +4365,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 224,
@@ -4161,7 +4384,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 225,
@@ -4180,7 +4404,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 226,
@@ -4199,7 +4424,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 227,
@@ -4217,7 +4443,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 228,
@@ -4235,7 +4462,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 229,
@@ -4254,7 +4482,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 230,
@@ -4272,7 +4501,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 231,
@@ -4290,7 +4520,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 232,
@@ -4308,7 +4539,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 233,
@@ -4326,7 +4558,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 234,
@@ -4344,7 +4577,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 235,
@@ -4363,7 +4597,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 236,
@@ -4382,7 +4617,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 237,
@@ -4400,7 +4636,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 238,
@@ -4418,7 +4655,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 239,
@@ -4437,7 +4675,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 240,
@@ -4456,7 +4695,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 241,
@@ -4475,7 +4715,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 242,
@@ -4493,7 +4734,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 243,
@@ -4512,7 +4754,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 244,
@@ -4530,7 +4773,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 245,
@@ -4548,7 +4792,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 246,
@@ -4567,7 +4812,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 247,
@@ -4585,7 +4831,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 248,
@@ -4604,7 +4851,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 249,
@@ -4623,7 +4871,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 250,
@@ -4642,7 +4891,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 251,
@@ -4661,7 +4911,8 @@
 "wave": 1,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 252,
@@ -4680,7 +4931,8 @@
 "wave": 1,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 253,
@@ -4699,7 +4951,8 @@
 "wave": 1,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 254,
@@ -4717,7 +4970,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 255,
@@ -4735,7 +4989,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 256,
@@ -4753,7 +5008,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 257,
@@ -4771,7 +5027,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 258,
@@ -4789,7 +5046,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 259,
@@ -4807,7 +5065,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 260,
@@ -4826,7 +5085,8 @@
 "wave": 1,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 261,
@@ -4845,7 +5105,8 @@
 "wave": 1,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 262,
@@ -4864,7 +5125,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 263,
@@ -4883,7 +5145,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 264,
@@ -4902,7 +5165,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 265,
@@ -4921,7 +5185,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 266,
@@ -4940,7 +5205,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 267,
@@ -4959,7 +5225,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 268,
@@ -4978,7 +5245,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 269,
@@ -4996,7 +5264,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 270,
@@ -5015,7 +5284,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 271,
@@ -5033,7 +5303,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 272,
@@ -5052,7 +5323,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 273,
@@ -5070,7 +5342,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 274,
@@ -5088,7 +5361,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 275,
@@ -5107,7 +5381,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 276,
@@ -5125,7 +5400,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 277,
@@ -5143,7 +5419,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 278,
@@ -5162,7 +5439,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 279,
@@ -5180,7 +5458,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 280,
@@ -5199,7 +5478,8 @@
 "wave": 1,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 281,
@@ -5218,7 +5498,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 282,
@@ -5236,7 +5517,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "kw"
 },
 {
 "n": 283,
@@ -5255,7 +5537,8 @@
 "wave": 1,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 284,
@@ -5274,7 +5557,8 @@
 "wave": 1,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 285,
@@ -5292,7 +5576,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "kw"
 },
 {
 "n": 286,
@@ -5311,7 +5596,8 @@
 "wave": 1,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 287,
@@ -5330,7 +5616,8 @@
 "wave": 1,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 288,
@@ -5349,7 +5636,8 @@
 "wave": 1,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 289,
@@ -5367,7 +5655,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 290,
@@ -5386,7 +5675,8 @@
 "wave": 1,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 291,
@@ -5405,7 +5695,8 @@
 "wave": 1,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 292,
@@ -5423,7 +5714,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 293,
@@ -5441,7 +5733,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 294,
@@ -5460,7 +5753,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 295,
@@ -5479,7 +5773,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 296,
@@ -5497,7 +5792,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "제주"
+"sido": "제주",
+"h2": "q"
 },
 {
 "n": 297,
@@ -5515,7 +5811,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 298,
@@ -5533,7 +5830,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 299,
@@ -5551,7 +5849,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 300,
@@ -5570,7 +5869,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 301,
@@ -5589,7 +5889,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 302,
@@ -5607,7 +5908,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 303,
@@ -5626,7 +5928,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 304,
@@ -5644,7 +5947,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 305,
@@ -5663,7 +5967,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 306,
@@ -5681,7 +5986,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 307,
@@ -5699,7 +6005,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 308,
@@ -5717,7 +6024,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 309,
@@ -5735,7 +6043,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 310,
@@ -5754,7 +6063,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 311,
@@ -5773,7 +6083,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 312,
@@ -5791,7 +6102,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 313,
@@ -5809,7 +6121,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 314,
@@ -5827,7 +6140,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 315,
@@ -5845,7 +6159,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 316,
@@ -5863,7 +6178,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 317,
@@ -5881,7 +6197,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 318,
@@ -5900,7 +6217,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 319,
@@ -5918,7 +6236,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 320,
@@ -5937,7 +6256,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 321,
@@ -5956,7 +6276,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 322,
@@ -5974,7 +6295,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 323,
@@ -5993,7 +6315,8 @@
 "wave": 1,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 324,
@@ -6011,7 +6334,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 325,
@@ -6030,7 +6354,8 @@
 "wave": 1,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 326,
@@ -6048,7 +6373,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 327,
@@ -6066,7 +6392,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 328,
@@ -6084,7 +6411,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 329,
@@ -6102,7 +6430,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 330,
@@ -6121,7 +6450,8 @@
 "wave": 1,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 331,
@@ -6140,7 +6470,8 @@
 "wave": 1,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 332,
@@ -6158,7 +6489,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 333,
@@ -6176,7 +6508,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 334,
@@ -6194,7 +6527,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 335,
@@ -6212,7 +6546,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 336,
@@ -6231,7 +6566,8 @@
 "wave": 1,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 337,
@@ -6249,7 +6585,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 338,
@@ -6267,7 +6604,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 339,
@@ -6285,7 +6623,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 340,
@@ -6303,7 +6642,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 341,
@@ -6322,7 +6662,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 342,
@@ -6341,7 +6682,8 @@
 "wave": 1,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 343,
@@ -6359,7 +6701,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 344,
@@ -6378,7 +6721,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 345,
@@ -6396,7 +6740,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 346,
@@ -6415,7 +6760,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 347,
@@ -6434,7 +6780,8 @@
 "wave": 1,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 348,
@@ -6452,7 +6799,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 349,
@@ -6470,7 +6818,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 350,
@@ -6488,7 +6837,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 351,
@@ -6507,7 +6857,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 352,
@@ -6525,7 +6876,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 353,
@@ -6543,7 +6895,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 354,
@@ -6562,7 +6915,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 355,
@@ -6581,7 +6935,8 @@
 "wave": 1,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 356,
@@ -6599,7 +6954,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 357,
@@ -6617,7 +6973,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "q"
 },
 {
 "n": 358,
@@ -6636,7 +6993,8 @@
 "wave": 1,
 "parent": "",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 359,
@@ -6654,7 +7012,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "q"
 },
 {
 "n": 360,
@@ -6673,7 +7032,8 @@
 "wave": 1,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 361,
@@ -6691,7 +7051,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 362,
@@ -6710,7 +7071,8 @@
 "wave": 1,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 363,
@@ -6728,7 +7090,8 @@
 "prio": 2,
 "wave": 1,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "q"
 },
 {
 "n": 364,
@@ -6746,7 +7109,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "울산"
+"sido": "울산",
+"h2": "kw"
 },
 {
 "n": 365,
@@ -6764,7 +7128,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 366,
@@ -6782,7 +7147,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 367,
@@ -6800,7 +7166,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 368,
@@ -6819,7 +7186,8 @@
 "wave": 2,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 369,
@@ -6838,7 +7206,8 @@
 "wave": 2,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 370,
@@ -6856,7 +7225,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 371,
@@ -6875,7 +7245,8 @@
 "wave": 2,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 372,
@@ -6893,7 +7264,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 373,
@@ -6912,7 +7284,8 @@
 "wave": 2,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 374,
@@ -6931,7 +7304,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 375,
@@ -6949,7 +7323,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 376,
@@ -6967,7 +7342,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 377,
@@ -6986,7 +7362,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 378,
@@ -7005,7 +7382,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 379,
@@ -7023,7 +7401,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 380,
@@ -7042,7 +7421,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 381,
@@ -7060,7 +7440,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 382,
@@ -7078,7 +7459,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 383,
@@ -7097,7 +7479,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 384,
@@ -7115,7 +7498,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 385,
@@ -7133,7 +7517,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 386,
@@ -7152,7 +7537,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 387,
@@ -7170,7 +7556,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 388,
@@ -7188,7 +7575,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 389,
@@ -7207,7 +7595,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 390,
@@ -7225,7 +7614,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 391,
@@ -7243,7 +7633,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 392,
@@ -7262,7 +7653,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 393,
@@ -7280,7 +7672,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 394,
@@ -7298,7 +7691,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 395,
@@ -7316,7 +7710,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 396,
@@ -7334,7 +7729,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 397,
@@ -7352,7 +7748,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 398,
@@ -7370,7 +7767,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 399,
@@ -7389,7 +7787,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 400,
@@ -7408,7 +7807,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 401,
@@ -7426,7 +7826,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 402,
@@ -7444,7 +7845,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 403,
@@ -7462,7 +7864,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 404,
@@ -7480,7 +7883,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 405,
@@ -7498,7 +7902,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 406,
@@ -7516,7 +7921,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 407,
@@ -7535,7 +7941,8 @@
 "wave": 2,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 408,
@@ -7553,7 +7960,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 409,
@@ -7571,7 +7979,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 410,
@@ -7590,7 +7999,8 @@
 "wave": 2,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 411,
@@ -7608,7 +8018,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 412,
@@ -7627,7 +8038,8 @@
 "wave": 2,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 413,
@@ -7646,7 +8058,8 @@
 "wave": 2,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 414,
@@ -7665,7 +8078,8 @@
 "wave": 2,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 415,
@@ -7684,7 +8098,8 @@
 "wave": 2,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 416,
@@ -7702,7 +8117,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 417,
@@ -7720,7 +8136,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 418,
@@ -7739,7 +8156,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 419,
@@ -7758,7 +8176,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 420,
@@ -7777,7 +8196,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 421,
@@ -7795,7 +8215,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 422,
@@ -7813,7 +8234,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 423,
@@ -7832,7 +8254,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 424,
@@ -7850,7 +8273,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 425,
@@ -7869,7 +8293,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 426,
@@ -7888,7 +8313,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 427,
@@ -7907,7 +8333,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 428,
@@ -7925,7 +8352,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 429,
@@ -7944,7 +8372,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 430,
@@ -7962,7 +8391,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 431,
@@ -7981,7 +8411,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 432,
@@ -8000,7 +8431,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 433,
@@ -8018,7 +8450,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 434,
@@ -8036,7 +8469,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "kw"
 },
 {
 "n": 435,
@@ -8055,7 +8489,8 @@
 "wave": 2,
 "parent": "",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 436,
@@ -8073,7 +8508,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "kw"
 },
 {
 "n": 437,
@@ -8092,7 +8528,8 @@
 "wave": 2,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 438,
@@ -8111,7 +8548,8 @@
 "wave": 2,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 439,
@@ -8130,7 +8568,8 @@
 "wave": 2,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 440,
@@ -8149,7 +8588,8 @@
 "wave": 2,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 441,
@@ -8168,7 +8608,8 @@
 "wave": 2,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 442,
@@ -8186,7 +8627,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 443,
@@ -8205,7 +8647,8 @@
 "wave": 2,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 444,
@@ -8224,7 +8667,8 @@
 "wave": 2,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 445,
@@ -8243,7 +8687,8 @@
 "wave": 2,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 446,
@@ -8261,7 +8706,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 447,
@@ -8280,7 +8726,8 @@
 "wave": 2,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 448,
@@ -8298,7 +8745,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 449,
@@ -8317,7 +8765,8 @@
 "wave": 2,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 450,
@@ -8336,7 +8785,8 @@
 "wave": 2,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 451,
@@ -8354,7 +8804,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 452,
@@ -8373,7 +8824,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 453,
@@ -8392,7 +8844,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 454,
@@ -8411,7 +8864,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 455,
@@ -8429,7 +8883,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 456,
@@ -8447,7 +8902,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 457,
@@ -8466,7 +8922,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 458,
@@ -8484,7 +8941,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 459,
@@ -8503,7 +8961,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 460,
@@ -8522,7 +8981,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 461,
@@ -8541,7 +9001,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 462,
@@ -8559,7 +9020,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 463,
@@ -8578,7 +9040,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 464,
@@ -8596,7 +9059,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 465,
@@ -8615,7 +9079,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 466,
@@ -8633,7 +9098,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 467,
@@ -8651,7 +9117,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 468,
@@ -8670,7 +9137,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 469,
@@ -8688,7 +9156,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 470,
@@ -8707,7 +9176,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 471,
@@ -8725,7 +9195,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 472,
@@ -8743,7 +9214,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 473,
@@ -8761,7 +9233,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 474,
@@ -8780,7 +9253,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 475,
@@ -8799,7 +9273,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 476,
@@ -8818,7 +9293,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 477,
@@ -8837,7 +9313,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 478,
@@ -8855,7 +9332,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 479,
@@ -8873,7 +9351,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 480,
@@ -8892,7 +9371,8 @@
 "wave": 2,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 481,
@@ -8911,7 +9391,8 @@
 "wave": 2,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 482,
@@ -8929,7 +9410,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 483,
@@ -8947,7 +9429,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 484,
@@ -8965,7 +9448,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 485,
@@ -8984,7 +9468,8 @@
 "wave": 2,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 486,
@@ -9003,7 +9488,8 @@
 "wave": 2,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 487,
@@ -9021,7 +9507,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 488,
@@ -9040,7 +9527,8 @@
 "wave": 2,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 489,
@@ -9058,7 +9546,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 490,
@@ -9076,7 +9565,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 491,
@@ -9095,7 +9585,8 @@
 "wave": 2,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 492,
@@ -9114,7 +9605,8 @@
 "wave": 2,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 493,
@@ -9133,7 +9625,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 494,
@@ -9151,7 +9644,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 495,
@@ -9170,7 +9664,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 496,
@@ -9188,7 +9683,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 497,
@@ -9207,7 +9703,8 @@
 "wave": 2,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 498,
@@ -9226,7 +9723,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 499,
@@ -9244,7 +9742,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 500,
@@ -9263,7 +9762,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 501,
@@ -9282,7 +9782,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 502,
@@ -9301,7 +9802,8 @@
 "wave": 2,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 503,
@@ -9319,7 +9821,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 504,
@@ -9337,7 +9840,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 505,
@@ -9356,7 +9860,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 506,
@@ -9374,7 +9879,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 507,
@@ -9393,7 +9899,8 @@
 "wave": 2,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 508,
@@ -9411,7 +9918,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 509,
@@ -9429,7 +9937,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 510,
@@ -9447,7 +9956,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 511,
@@ -9466,7 +9976,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.03
+"bac": 0.03,
+"h2": "q"
 },
 {
 "n": 512,
@@ -9485,7 +9996,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.031
+"bac": 0.031,
+"h2": "kw"
 },
 {
 "n": 513,
@@ -9505,7 +10017,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.032,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 514,
@@ -9525,7 +10038,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.033,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 515,
@@ -9545,7 +10059,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.034,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 516,
@@ -9565,7 +10080,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.035,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 517,
@@ -9585,7 +10101,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.036,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 518,
@@ -9605,7 +10122,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.037,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 519,
@@ -9624,7 +10142,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.038
+"bac": 0.038,
+"h2": "q"
 },
 {
 "n": 520,
@@ -9643,7 +10162,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.039
+"bac": 0.039,
+"h2": "kw"
 },
 {
 "n": 521,
@@ -9663,7 +10183,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.04,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 522,
@@ -9683,7 +10204,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.041,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 523,
@@ -9702,7 +10224,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.042
+"bac": 0.042,
+"h2": "kw"
 },
 {
 "n": 524,
@@ -9721,7 +10244,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.043
+"bac": 0.043,
+"h2": "q"
 },
 {
 "n": 525,
@@ -9740,7 +10264,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.044
+"bac": 0.044,
+"h2": "kw"
 },
 {
 "n": 526,
@@ -9759,7 +10284,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.045
+"bac": 0.045,
+"h2": "kw"
 },
 {
 "n": 527,
@@ -9779,7 +10305,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.046,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 528,
@@ -9799,7 +10326,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.047,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 529,
@@ -9818,7 +10346,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.048
+"bac": 0.048,
+"h2": "q"
 },
 {
 "n": 530,
@@ -9838,7 +10367,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.049,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 531,
@@ -9857,7 +10387,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.05
+"bac": 0.05,
+"h2": "kw"
 },
 {
 "n": 532,
@@ -9876,7 +10407,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.051
+"bac": 0.051,
+"h2": "q"
 },
 {
 "n": 533,
@@ -9896,7 +10428,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.052,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 534,
@@ -9916,7 +10449,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.053,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 535,
@@ -9936,7 +10470,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.054,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 536,
@@ -9955,7 +10490,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.055
+"bac": 0.055,
+"h2": "q"
 },
 {
 "n": 537,
@@ -9975,7 +10511,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.056,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 538,
@@ -9995,7 +10532,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.057,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 539,
@@ -10014,7 +10552,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.058
+"bac": 0.058,
+"h2": "kw"
 },
 {
 "n": 540,
@@ -10033,7 +10572,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.059
+"bac": 0.059,
+"h2": "q"
 },
 {
 "n": 541,
@@ -10052,7 +10592,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.06
+"bac": 0.06,
+"h2": "q"
 },
 {
 "n": 542,
@@ -10072,7 +10613,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.061,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 543,
@@ -10092,7 +10634,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.062,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 544,
@@ -10111,7 +10654,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.063
+"bac": 0.063,
+"h2": "kw"
 },
 {
 "n": 545,
@@ -10131,7 +10675,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.064,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 546,
@@ -10150,7 +10695,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.065
+"bac": 0.065,
+"h2": "q"
 },
 {
 "n": 547,
@@ -10169,7 +10715,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.066
+"bac": 0.066,
+"h2": "q"
 },
 {
 "n": 548,
@@ -10189,7 +10736,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.067,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 549,
@@ -10208,7 +10756,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.068
+"bac": 0.068,
+"h2": "q"
 },
 {
 "n": 550,
@@ -10228,7 +10777,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.069,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 551,
@@ -10248,7 +10798,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.07,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 552,
@@ -10268,7 +10819,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.071,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 553,
@@ -10287,7 +10839,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.072
+"bac": 0.072,
+"h2": "q"
 },
 {
 "n": 554,
@@ -10307,7 +10860,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.073,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 555,
@@ -10327,7 +10881,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.074,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 556,
@@ -10346,7 +10901,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.075
+"bac": 0.075,
+"h2": "q"
 },
 {
 "n": 557,
@@ -10365,7 +10921,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.076
+"bac": 0.076,
+"h2": "kw"
 },
 {
 "n": 558,
@@ -10385,7 +10942,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.077,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 559,
@@ -10404,7 +10962,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.078
+"bac": 0.078,
+"h2": "q"
 },
 {
 "n": 560,
@@ -10423,7 +10982,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.079
+"bac": 0.079,
+"h2": "q"
 },
 {
 "n": 561,
@@ -10443,7 +11003,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.08,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 562,
@@ -10463,7 +11024,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.081,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 563,
@@ -10482,7 +11044,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.082
+"bac": 0.082,
+"h2": "q"
 },
 {
 "n": 564,
@@ -10501,7 +11064,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.083
+"bac": 0.083,
+"h2": "q"
 },
 {
 "n": 565,
@@ -10521,7 +11085,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.084,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 566,
@@ -10540,7 +11105,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.085
+"bac": 0.085,
+"h2": "q"
 },
 {
 "n": 567,
@@ -10559,7 +11125,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.086
+"bac": 0.086,
+"h2": "q"
 },
 {
 "n": 568,
@@ -10579,7 +11146,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.087,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 569,
@@ -10599,7 +11167,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.088,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 570,
@@ -10619,7 +11188,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.089,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 571,
@@ -10639,7 +11209,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.09,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 572,
@@ -10659,7 +11230,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.091,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 573,
@@ -10678,7 +11250,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.092
+"bac": 0.092,
+"h2": "kw"
 },
 {
 "n": 574,
@@ -10697,7 +11270,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.093
+"bac": 0.093,
+"h2": "kw"
 },
 {
 "n": 575,
@@ -10716,7 +11290,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.094
+"bac": 0.094,
+"h2": "q"
 },
 {
 "n": 576,
@@ -10735,7 +11310,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.095
+"bac": 0.095,
+"h2": "q"
 },
 {
 "n": 577,
@@ -10754,7 +11330,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.096
+"bac": 0.096,
+"h2": "q"
 },
 {
 "n": 578,
@@ -10774,7 +11351,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.097,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 579,
@@ -10793,7 +11371,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.098
+"bac": 0.098,
+"h2": "q"
 },
 {
 "n": 580,
@@ -10813,7 +11392,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.099,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 581,
@@ -10833,7 +11413,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.1,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 582,
@@ -10852,7 +11433,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.101
+"bac": 0.101,
+"h2": "kw"
 },
 {
 "n": 583,
@@ -10871,7 +11453,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.102
+"bac": 0.102,
+"h2": "q"
 },
 {
 "n": 584,
@@ -10891,7 +11474,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.103,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 585,
@@ -10911,7 +11495,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.104,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 586,
@@ -10931,7 +11516,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.105,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 587,
@@ -10951,7 +11537,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.106,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 588,
@@ -10971,7 +11558,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.107,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 589,
@@ -10991,7 +11579,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.108,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 590,
@@ -11010,7 +11599,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.109
+"bac": 0.109,
+"h2": "q"
 },
 {
 "n": 591,
@@ -11030,7 +11620,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.11,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 592,
@@ -11050,7 +11641,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.111,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 593,
@@ -11069,7 +11661,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.112
+"bac": 0.112,
+"h2": "kw"
 },
 {
 "n": 594,
@@ -11088,7 +11681,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.113
+"bac": 0.113,
+"h2": "q"
 },
 {
 "n": 595,
@@ -11108,7 +11702,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.114,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 596,
@@ -11127,7 +11722,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.115
+"bac": 0.115,
+"h2": "kw"
 },
 {
 "n": 597,
@@ -11147,7 +11743,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.116,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 598,
@@ -11166,7 +11763,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.117
+"bac": 0.117,
+"h2": "kw"
 },
 {
 "n": 599,
@@ -11185,7 +11783,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.118
+"bac": 0.118,
+"h2": "kw"
 },
 {
 "n": 600,
@@ -11204,7 +11803,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.119
+"bac": 0.119,
+"h2": "q"
 },
 {
 "n": 601,
@@ -11223,7 +11823,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.12
+"bac": 0.12,
+"h2": "q"
 },
 {
 "n": 602,
@@ -11243,7 +11844,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.121,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 603,
@@ -11262,7 +11864,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.122
+"bac": 0.122,
+"h2": "q"
 },
 {
 "n": 604,
@@ -11281,7 +11884,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.123
+"bac": 0.123,
+"h2": "q"
 },
 {
 "n": 605,
@@ -11301,7 +11905,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.124,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 606,
@@ -11321,7 +11926,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.125,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 607,
@@ -11341,7 +11947,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.126,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 608,
@@ -11361,7 +11968,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.127,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 609,
@@ -11381,7 +11989,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.128,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 610,
@@ -11401,7 +12010,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.129,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 611,
@@ -11420,7 +12030,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.13
+"bac": 0.13,
+"h2": "q"
 },
 {
 "n": 612,
@@ -11440,7 +12051,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.131,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 613,
@@ -11459,7 +12071,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.132
+"bac": 0.132,
+"h2": "kw"
 },
 {
 "n": 614,
@@ -11478,7 +12091,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.133
+"bac": 0.133,
+"h2": "kw"
 },
 {
 "n": 615,
@@ -11497,7 +12111,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.134
+"bac": 0.134,
+"h2": "kw"
 },
 {
 "n": 616,
@@ -11516,7 +12131,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.135
+"bac": 0.135,
+"h2": "kw"
 },
 {
 "n": 617,
@@ -11535,7 +12151,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.136
+"bac": 0.136,
+"h2": "q"
 },
 {
 "n": 618,
@@ -11555,7 +12172,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.137,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 619,
@@ -11574,7 +12192,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.138
+"bac": 0.138,
+"h2": "q"
 },
 {
 "n": 620,
@@ -11593,7 +12212,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.139
+"bac": 0.139,
+"h2": "kw"
 },
 {
 "n": 621,
@@ -11612,7 +12232,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.14
+"bac": 0.14,
+"h2": "q"
 },
 {
 "n": 622,
@@ -11632,7 +12253,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.141,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 623,
@@ -11651,7 +12273,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.142
+"bac": 0.142,
+"h2": "kw"
 },
 {
 "n": 624,
@@ -11670,7 +12293,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.143
+"bac": 0.143,
+"h2": "q"
 },
 {
 "n": 625,
@@ -11690,7 +12314,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.144,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 626,
@@ -11709,7 +12334,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.145
+"bac": 0.145,
+"h2": "kw"
 },
 {
 "n": 627,
@@ -11728,7 +12354,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.146
+"bac": 0.146,
+"h2": "q"
 },
 {
 "n": 628,
@@ -11747,7 +12374,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.147
+"bac": 0.147,
+"h2": "q"
 },
 {
 "n": 629,
@@ -11766,7 +12394,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.148
+"bac": 0.148,
+"h2": "q"
 },
 {
 "n": 630,
@@ -11785,7 +12414,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.149
+"bac": 0.149,
+"h2": "q"
 },
 {
 "n": 631,
@@ -11805,7 +12435,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.15,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 632,
@@ -11824,7 +12455,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.151
+"bac": 0.151,
+"h2": "q"
 },
 {
 "n": 633,
@@ -11844,7 +12476,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.152,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 634,
@@ -11864,7 +12497,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.153,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 635,
@@ -11884,7 +12518,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.154,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 636,
@@ -11903,7 +12538,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.155
+"bac": 0.155,
+"h2": "q"
 },
 {
 "n": 637,
@@ -11922,7 +12558,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.156
+"bac": 0.156,
+"h2": "kw"
 },
 {
 "n": 638,
@@ -11942,7 +12579,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.157,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 639,
@@ -11962,7 +12600,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.158,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 640,
@@ -11982,7 +12621,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.159,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 641,
@@ -12001,7 +12641,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.16
+"bac": 0.16,
+"h2": "kw"
 },
 {
 "n": 642,
@@ -12020,7 +12661,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.161
+"bac": 0.161,
+"h2": "kw"
 },
 {
 "n": 643,
@@ -12040,7 +12682,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.162,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 644,
@@ -12060,7 +12703,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.163,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 645,
@@ -12080,7 +12724,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.164,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 646,
@@ -12100,7 +12745,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.165,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 647,
@@ -12119,7 +12765,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.166
+"bac": 0.166,
+"h2": "q"
 },
 {
 "n": 648,
@@ -12139,7 +12786,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.167,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 649,
@@ -12158,7 +12806,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.168
+"bac": 0.168,
+"h2": "kw"
 },
 {
 "n": 650,
@@ -12178,7 +12827,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.169,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 651,
@@ -12197,7 +12847,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.17
+"bac": 0.17,
+"h2": "kw"
 },
 {
 "n": 652,
@@ -12217,7 +12868,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.171,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 653,
@@ -12237,7 +12889,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.172,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 654,
@@ -12257,7 +12910,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.173,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 655,
@@ -12277,7 +12931,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.174,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 656,
@@ -12296,7 +12951,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.175
+"bac": 0.175,
+"h2": "kw"
 },
 {
 "n": 657,
@@ -12315,7 +12971,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.176
+"bac": 0.176,
+"h2": "kw"
 },
 {
 "n": 658,
@@ -12334,7 +12991,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.177
+"bac": 0.177,
+"h2": "q"
 },
 {
 "n": 659,
@@ -12353,7 +13011,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.178
+"bac": 0.178,
+"h2": "kw"
 },
 {
 "n": 660,
@@ -12373,7 +13032,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.179,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 661,
@@ -12392,7 +13052,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.18
+"bac": 0.18,
+"h2": "kw"
 },
 {
 "n": 662,
@@ -12412,7 +13073,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.181,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 663,
@@ -12431,7 +13093,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.182
+"bac": 0.182,
+"h2": "kw"
 },
 {
 "n": 664,
@@ -12451,7 +13114,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.183,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 665,
@@ -12471,7 +13135,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.184,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 666,
@@ -12490,7 +13155,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.185
+"bac": 0.185,
+"h2": "q"
 },
 {
 "n": 667,
@@ -12510,7 +13176,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.186,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 668,
@@ -12530,7 +13197,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.187,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 669,
@@ -12550,7 +13218,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.188,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 670,
@@ -12570,7 +13239,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.189,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 671,
@@ -12590,7 +13260,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.19,
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 672,
@@ -12609,7 +13280,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.191
+"bac": 0.191,
+"h2": "kw"
 },
 {
 "n": 673,
@@ -12628,7 +13300,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.192
+"bac": 0.192,
+"h2": "kw"
 },
 {
 "n": 674,
@@ -12647,7 +13320,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.193
+"bac": 0.193,
+"h2": "q"
 },
 {
 "n": 675,
@@ -12667,7 +13341,8 @@
 "parent": "",
 "sido": "",
 "bac": 0.194,
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 676,
@@ -12686,7 +13361,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.195
+"bac": 0.195,
+"h2": "kw"
 },
 {
 "n": 677,
@@ -12705,7 +13381,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.196
+"bac": 0.196,
+"h2": "kw"
 },
 {
 "n": 678,
@@ -12724,7 +13401,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.197
+"bac": 0.197,
+"h2": "q"
 },
 {
 "n": 679,
@@ -12743,7 +13421,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.198
+"bac": 0.198,
+"h2": "q"
 },
 {
 "n": 680,
@@ -12762,7 +13441,8 @@
 "wave": 2,
 "parent": "",
 "sido": "",
-"bac": 0.199
+"bac": 0.199,
+"h2": "q"
 },
 {
 "n": 681,
@@ -12780,7 +13460,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "q"
 },
 {
 "n": 682,
@@ -12798,7 +13479,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 683,
@@ -12816,7 +13498,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "q"
 },
 {
 "n": 684,
@@ -12835,7 +13518,8 @@
 "wave": 2,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 685,
@@ -12853,7 +13537,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 686,
@@ -12871,7 +13556,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "kw"
 },
 {
 "n": 687,
@@ -12890,7 +13576,8 @@
 "wave": 2,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 688,
@@ -12908,7 +13595,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "울산"
+"sido": "울산",
+"h2": "kw"
 },
 {
 "n": 689,
@@ -12927,7 +13615,8 @@
 "wave": 2,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 690,
@@ -12946,7 +13635,8 @@
 "wave": 2,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 691,
@@ -12964,7 +13654,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 692,
@@ -12982,7 +13673,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 693,
@@ -13001,7 +13693,8 @@
 "wave": 2,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 694,
@@ -13019,7 +13712,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 695,
@@ -13037,7 +13731,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 696,
@@ -13055,7 +13750,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 697,
@@ -13073,7 +13769,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "",
-"sido": "제주"
+"sido": "제주",
+"h2": "kw"
 },
 {
 "n": 698,
@@ -13092,7 +13789,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 699,
@@ -13110,7 +13808,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 700,
@@ -13128,7 +13827,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 701,
@@ -13146,7 +13846,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 702,
@@ -13164,7 +13865,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 703,
@@ -13182,7 +13884,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 704,
@@ -13201,7 +13904,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 705,
@@ -13219,7 +13923,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 706,
@@ -13237,7 +13942,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 707,
@@ -13255,7 +13961,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 708,
@@ -13273,7 +13980,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 709,
@@ -13291,7 +13999,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 710,
@@ -13310,7 +14019,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 711,
@@ -13328,7 +14038,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 712,
@@ -13347,7 +14058,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 713,
@@ -13365,7 +14077,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 714,
@@ -13384,7 +14097,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 715,
@@ -13402,7 +14116,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 716,
@@ -13420,7 +14135,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 717,
@@ -13438,7 +14154,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 718,
@@ -13456,7 +14173,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 719,
@@ -13474,7 +14192,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 720,
@@ -13493,7 +14212,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 721,
@@ -13512,7 +14232,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 722,
@@ -13530,7 +14251,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 723,
@@ -13548,7 +14270,8 @@
 "prio": 2,
 "wave": 2,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 724,
@@ -13567,7 +14290,8 @@
 "wave": 2,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 725,
@@ -13586,7 +14310,8 @@
 "wave": 2,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 726,
@@ -13605,7 +14330,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 727,
@@ -13623,7 +14349,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 728,
@@ -13642,7 +14369,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 729,
@@ -13660,7 +14388,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 730,
@@ -13678,7 +14407,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 731,
@@ -13697,7 +14427,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 732,
@@ -13715,7 +14446,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 733,
@@ -13733,7 +14465,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 734,
@@ -13752,7 +14485,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 735,
@@ -13770,7 +14504,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 736,
@@ -13789,7 +14524,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 737,
@@ -13807,7 +14543,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 738,
@@ -13825,7 +14562,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 739,
@@ -13843,7 +14581,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 740,
@@ -13862,7 +14601,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 741,
@@ -13880,7 +14620,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 742,
@@ -13898,7 +14639,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 743,
@@ -13916,7 +14658,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 744,
@@ -13935,7 +14678,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 745,
@@ -13953,7 +14697,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 746,
@@ -13971,7 +14716,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 747,
@@ -13989,7 +14735,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 748,
@@ -14007,7 +14754,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 749,
@@ -14026,7 +14774,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 750,
@@ -14045,7 +14794,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 751,
@@ -14063,7 +14813,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 752,
@@ -14081,7 +14832,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 753,
@@ -14099,7 +14851,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 754,
@@ -14118,7 +14871,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 755,
@@ -14136,7 +14890,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 756,
@@ -14155,7 +14910,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 757,
@@ -14173,7 +14929,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 758,
@@ -14191,7 +14948,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "kw"
 },
 {
 "n": 759,
@@ -14209,7 +14967,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 760,
@@ -14228,7 +14987,8 @@
 "wave": 3,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 761,
@@ -14247,7 +15007,8 @@
 "wave": 3,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 762,
@@ -14265,7 +15026,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 763,
@@ -14283,7 +15045,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "q"
 },
 {
 "n": 764,
@@ -14302,7 +15065,8 @@
 "wave": 3,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 765,
@@ -14321,7 +15085,8 @@
 "wave": 3,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 766,
@@ -14339,7 +15104,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 767,
@@ -14357,7 +15123,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 768,
@@ -14376,7 +15143,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 769,
@@ -14394,7 +15162,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 770,
@@ -14413,7 +15182,8 @@
 "wave": 3,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 771,
@@ -14432,7 +15202,8 @@
 "wave": 3,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 772,
@@ -14451,7 +15222,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 773,
@@ -14469,7 +15241,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 774,
@@ -14488,7 +15261,8 @@
 "wave": 3,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 775,
@@ -14507,7 +15281,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 776,
@@ -14525,7 +15300,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 777,
@@ -14544,7 +15320,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 778,
@@ -14562,7 +15339,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 779,
@@ -14580,7 +15358,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 780,
@@ -14599,7 +15378,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 781,
@@ -14618,7 +15398,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 782,
@@ -14636,7 +15417,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 783,
@@ -14655,7 +15437,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 784,
@@ -14674,7 +15457,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 785,
@@ -14693,7 +15477,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 786,
@@ -14711,7 +15496,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 787,
@@ -14730,7 +15516,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 788,
@@ -14749,7 +15536,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 789,
@@ -14767,7 +15555,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 790,
@@ -14786,7 +15575,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 791,
@@ -14805,7 +15595,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 792,
@@ -14823,7 +15614,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 793,
@@ -14842,7 +15634,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 794,
@@ -14860,7 +15653,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 795,
@@ -14878,7 +15672,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 796,
@@ -14896,7 +15691,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 797,
@@ -14915,7 +15711,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 798,
@@ -14933,7 +15730,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 799,
@@ -14952,7 +15750,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 800,
@@ -14970,7 +15769,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 801,
@@ -14989,7 +15789,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 802,
@@ -15007,7 +15808,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 803,
@@ -15026,7 +15828,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 804,
@@ -15044,7 +15847,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 805,
@@ -15063,7 +15867,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 806,
@@ -15082,7 +15887,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 807,
@@ -15100,7 +15906,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 808,
@@ -15119,7 +15926,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 809,
@@ -15138,7 +15946,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 810,
@@ -15156,7 +15965,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 811,
@@ -15174,7 +15984,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 812,
@@ -15193,7 +16004,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 813,
@@ -15212,7 +16024,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 814,
@@ -15231,7 +16044,8 @@
 "wave": 3,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 815,
@@ -15250,7 +16064,8 @@
 "wave": 3,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 816,
@@ -15268,7 +16083,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 817,
@@ -15286,7 +16102,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 818,
@@ -15305,7 +16122,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 819,
@@ -15323,7 +16141,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 820,
@@ -15342,7 +16161,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 821,
@@ -15360,7 +16180,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 822,
@@ -15379,7 +16200,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 823,
@@ -15397,7 +16219,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 824,
@@ -15416,7 +16239,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 825,
@@ -15434,7 +16258,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 826,
@@ -15452,7 +16277,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 827,
@@ -15471,7 +16297,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 828,
@@ -15490,7 +16317,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 829,
@@ -15508,7 +16336,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 830,
@@ -15527,7 +16356,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 831,
@@ -15546,7 +16376,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 832,
@@ -15564,7 +16395,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 833,
@@ -15583,7 +16415,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 834,
@@ -15601,7 +16434,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 835,
@@ -15619,7 +16453,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "q"
 },
 {
 "n": 836,
@@ -15637,7 +16472,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 837,
@@ -15656,7 +16492,8 @@
 "wave": 3,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 838,
@@ -15674,7 +16511,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "q"
 },
 {
 "n": 839,
@@ -15692,7 +16530,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 840,
@@ -15710,7 +16549,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "q"
 },
 {
 "n": 841,
@@ -15728,7 +16568,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "q"
 },
 {
 "n": 842,
@@ -15746,7 +16587,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "울산"
+"sido": "울산",
+"h2": "kw"
 },
 {
 "n": 843,
@@ -15764,7 +16606,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 844,
@@ -15782,7 +16625,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 845,
@@ -15801,7 +16645,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 846,
@@ -15819,7 +16664,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 847,
@@ -15837,7 +16683,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 848,
@@ -15855,7 +16702,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 849,
@@ -15873,7 +16721,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 850,
@@ -15892,7 +16741,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 851,
@@ -15910,7 +16760,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "제주"
+"sido": "제주",
+"h2": "kw"
 },
 {
 "n": 852,
@@ -15929,7 +16780,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 853,
@@ -15947,7 +16799,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 854,
@@ -15965,7 +16818,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 855,
@@ -15983,7 +16837,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 856,
@@ -16001,7 +16856,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 857,
@@ -16020,7 +16876,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 858,
@@ -16039,7 +16896,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 859,
@@ -16058,7 +16916,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 860,
@@ -16077,7 +16936,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 861,
@@ -16096,7 +16956,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 862,
@@ -16114,7 +16975,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 863,
@@ -16132,7 +16994,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 864,
@@ -16151,7 +17014,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 865,
@@ -16169,7 +17033,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 866,
@@ -16188,7 +17053,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 867,
@@ -16206,7 +17072,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 868,
@@ -16225,7 +17092,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 869,
@@ -16244,7 +17112,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 870,
@@ -16262,7 +17131,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 871,
@@ -16280,7 +17150,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 872,
@@ -16299,7 +17170,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 873,
@@ -16317,7 +17189,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 874,
@@ -16336,7 +17209,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 875,
@@ -16355,7 +17229,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 876,
@@ -16374,7 +17249,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 877,
@@ -16392,7 +17268,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 878,
@@ -16411,7 +17288,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 879,
@@ -16429,7 +17307,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 880,
@@ -16447,7 +17326,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 881,
@@ -16466,7 +17346,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 882,
@@ -16485,7 +17366,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 883,
@@ -16503,7 +17385,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 884,
@@ -16521,7 +17404,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 885,
@@ -16540,7 +17424,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 886,
@@ -16558,7 +17443,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 887,
@@ -16576,7 +17462,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 888,
@@ -16594,7 +17481,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 889,
@@ -16612,7 +17500,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 890,
@@ -16630,7 +17519,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 891,
@@ -16648,7 +17538,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 892,
@@ -16666,7 +17557,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 893,
@@ -16684,7 +17576,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 894,
@@ -16703,7 +17596,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 895,
@@ -16722,7 +17616,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 896,
@@ -16740,7 +17635,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 897,
@@ -16758,7 +17654,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 898,
@@ -16776,7 +17673,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 899,
@@ -16794,7 +17692,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 900,
@@ -16812,7 +17711,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 901,
@@ -16831,7 +17731,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 902,
@@ -16850,7 +17751,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 903,
@@ -16869,7 +17771,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 904,
@@ -16888,7 +17791,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 905,
@@ -16907,7 +17811,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 906,
@@ -16925,7 +17830,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 907,
@@ -16943,7 +17849,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 908,
@@ -16961,7 +17868,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 909,
@@ -16979,7 +17887,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 910,
@@ -16998,7 +17907,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 911,
@@ -17017,7 +17927,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 912,
@@ -17036,7 +17947,8 @@
 "wave": 3,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 913,
@@ -17055,7 +17967,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 914,
@@ -17073,7 +17986,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "kw"
 },
 {
 "n": 915,
@@ -17091,7 +18005,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "kw"
 },
 {
 "n": 916,
@@ -17110,7 +18025,8 @@
 "wave": 3,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 917,
@@ -17128,7 +18044,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "kw"
 },
 {
 "n": 918,
@@ -17147,7 +18064,8 @@
 "wave": 3,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 919,
@@ -17165,7 +18083,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "울산"
+"sido": "울산",
+"h2": "kw"
 },
 {
 "n": 920,
@@ -17183,7 +18102,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 921,
@@ -17201,7 +18121,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 922,
@@ -17220,7 +18141,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 923,
@@ -17239,7 +18161,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 924,
@@ -17257,7 +18180,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 925,
@@ -17275,7 +18199,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 926,
@@ -17293,7 +18218,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 927,
@@ -17312,7 +18238,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 928,
@@ -17331,7 +18258,8 @@
 "wave": 3,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 929,
@@ -17350,7 +18278,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 930,
@@ -17368,7 +18297,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 931,
@@ -17386,7 +18316,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 932,
@@ -17404,7 +18335,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 933,
@@ -17422,7 +18354,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 934,
@@ -17441,7 +18374,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 935,
@@ -17460,7 +18394,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 936,
@@ -17478,7 +18413,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 937,
@@ -17497,7 +18433,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 938,
@@ -17516,7 +18453,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 939,
@@ -17535,7 +18473,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 940,
@@ -17554,7 +18493,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 941,
@@ -17573,7 +18513,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 942,
@@ -17592,7 +18533,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 943,
@@ -17610,7 +18552,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 944,
@@ -17628,7 +18571,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 945,
@@ -17646,7 +18590,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 946,
@@ -17665,7 +18610,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 947,
@@ -17683,7 +18629,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 948,
@@ -17701,7 +18648,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 949,
@@ -17719,7 +18667,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 950,
@@ -17738,7 +18687,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 951,
@@ -17757,7 +18707,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 952,
@@ -17775,7 +18726,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 953,
@@ -17793,7 +18745,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 954,
@@ -17811,7 +18764,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 955,
@@ -17830,7 +18784,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 956,
@@ -17849,7 +18804,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 957,
@@ -17867,7 +18823,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 958,
@@ -17885,7 +18842,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 959,
@@ -17903,7 +18861,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 960,
@@ -17922,7 +18881,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 961,
@@ -17940,7 +18900,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 962,
@@ -17958,7 +18919,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 963,
@@ -17976,7 +18938,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 964,
@@ -17995,7 +18958,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 965,
@@ -18014,7 +18978,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 966,
@@ -18033,7 +18998,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 967,
@@ -18051,7 +19017,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 968,
@@ -18070,7 +19037,8 @@
 "wave": 3,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 969,
@@ -18088,7 +19056,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 970,
@@ -18106,7 +19075,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 971,
@@ -18124,7 +19094,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 972,
@@ -18142,7 +19113,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 973,
@@ -18160,7 +19132,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 974,
@@ -18178,7 +19151,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 975,
@@ -18197,7 +19171,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 976,
@@ -18215,7 +19190,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 977,
@@ -18233,7 +19209,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 978,
@@ -18251,7 +19228,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 979,
@@ -18269,7 +19247,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 980,
@@ -18287,7 +19266,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 981,
@@ -18306,7 +19286,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 982,
@@ -18324,7 +19305,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 983,
@@ -18342,7 +19324,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 984,
@@ -18360,7 +19343,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 985,
@@ -18378,7 +19362,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 986,
@@ -18396,7 +19381,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 987,
@@ -18415,7 +19401,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 988,
@@ -18434,7 +19421,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 989,
@@ -18452,7 +19440,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "q"
 },
 {
 "n": 990,
@@ -18470,7 +19459,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 991,
@@ -18488,7 +19478,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "q"
 },
 {
 "n": 992,
@@ -18507,7 +19498,8 @@
 "wave": 3,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 993,
@@ -18525,7 +19517,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 994,
@@ -18544,7 +19537,8 @@
 "wave": 3,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 995,
@@ -18562,7 +19556,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "kw"
 },
 {
 "n": 996,
@@ -18581,7 +19576,8 @@
 "wave": 3,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 997,
@@ -18600,7 +19596,8 @@
 "wave": 3,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 998,
@@ -18619,7 +19616,8 @@
 "wave": 3,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 999,
@@ -18638,7 +19636,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1000,
@@ -18657,7 +19656,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1001,
@@ -18676,7 +19676,8 @@
 "wave": 3,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1002,
@@ -18695,7 +19696,8 @@
 "wave": 3,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1003,
@@ -18714,7 +19716,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1004,
@@ -18733,7 +19736,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1005,
@@ -18752,7 +19756,8 @@
 "wave": 3,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1006,
@@ -18770,7 +19775,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1007,
@@ -18789,7 +19795,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1008,
@@ -18808,7 +19815,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1009,
@@ -18827,7 +19835,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1010,
@@ -18846,7 +19855,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1011,
@@ -18865,7 +19875,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1012,
@@ -18883,7 +19894,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1013,
@@ -18901,7 +19913,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1014,
@@ -18920,7 +19933,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1015,
@@ -18939,7 +19953,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1016,
@@ -18957,7 +19972,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1017,
@@ -18975,7 +19991,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1018,
@@ -18993,7 +20010,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1019,
@@ -19011,7 +20029,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1020,
@@ -19029,7 +20048,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1021,
@@ -19048,7 +20068,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1022,
@@ -19067,7 +20088,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1023,
@@ -19085,7 +20107,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1024,
@@ -19104,7 +20127,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1025,
@@ -19122,7 +20146,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1026,
@@ -19140,7 +20165,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1027,
@@ -19158,7 +20184,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1028,
@@ -19176,7 +20203,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1029,
@@ -19195,7 +20223,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1030,
@@ -19213,7 +20242,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1031,
@@ -19232,7 +20262,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1032,
@@ -19250,7 +20281,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1033,
@@ -19269,7 +20301,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1034,
@@ -19288,7 +20321,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1035,
@@ -19306,7 +20340,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1036,
@@ -19325,7 +20360,8 @@
 "wave": 3,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1037,
@@ -19344,7 +20380,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1038,
@@ -19363,7 +20400,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1039,
@@ -19382,7 +20420,8 @@
 "wave": 3,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1040,
@@ -19400,7 +20439,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 1041,
@@ -19419,7 +20459,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1042,
@@ -19437,7 +20478,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1043,
@@ -19455,7 +20497,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1044,
@@ -19474,7 +20517,8 @@
 "wave": 3,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1045,
@@ -19492,7 +20536,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1046,
@@ -19510,7 +20555,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1047,
@@ -19529,7 +20575,8 @@
 "wave": 3,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1048,
@@ -19547,7 +20594,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1049,
@@ -19565,7 +20613,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1050,
@@ -19584,7 +20633,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1051,
@@ -19602,7 +20652,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1052,
@@ -19621,7 +20672,8 @@
 "wave": 3,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1053,
@@ -19639,7 +20691,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1054,
@@ -19657,7 +20710,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1055,
@@ -19675,7 +20729,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1056,
@@ -19693,7 +20748,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1057,
@@ -19712,7 +20768,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1058,
@@ -19731,7 +20788,8 @@
 "wave": 3,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1059,
@@ -19750,7 +20808,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1060,
@@ -19769,7 +20828,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1061,
@@ -19787,7 +20847,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1062,
@@ -19805,7 +20866,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1063,
@@ -19824,7 +20886,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1064,
@@ -19842,7 +20905,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1065,
@@ -19861,7 +20925,8 @@
 "wave": 3,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1066,
@@ -19879,7 +20944,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "kw"
 },
 {
 "n": 1067,
@@ -19897,7 +20963,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1068,
@@ -19916,7 +20983,8 @@
 "wave": 3,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1069,
@@ -19934,7 +21002,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "q"
 },
 {
 "n": 1070,
@@ -19953,7 +21022,8 @@
 "wave": 3,
 "parent": "",
 "sido": "대구",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1071,
@@ -19972,7 +21042,8 @@
 "wave": 3,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1072,
@@ -19991,7 +21062,8 @@
 "wave": 3,
 "parent": "",
 "sido": "대전",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1073,
@@ -20010,7 +21082,8 @@
 "wave": 3,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1074,
@@ -20029,7 +21102,8 @@
 "wave": 3,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1075,
@@ -20047,7 +21121,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1076,
@@ -20065,7 +21140,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1077,
@@ -20084,7 +21160,8 @@
 "wave": 3,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1078,
@@ -20102,7 +21179,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1079,
@@ -20120,7 +21198,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1080,
@@ -20138,7 +21217,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1081,
@@ -20157,7 +21237,8 @@
 "wave": 3,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1082,
@@ -20176,7 +21257,8 @@
 "wave": 3,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1083,
@@ -20195,7 +21277,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1084,
@@ -20213,7 +21296,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1085,
@@ -20231,7 +21315,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1086,
@@ -20249,7 +21334,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1087,
@@ -20268,7 +21354,8 @@
 "wave": 3,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1088,
@@ -20286,7 +21373,8 @@
 "prio": 2,
 "wave": 3,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1089,
@@ -20304,7 +21392,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1090,
@@ -20322,7 +21411,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1091,
@@ -20341,7 +21431,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1092,
@@ -20359,7 +21450,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1093,
@@ -20377,7 +21469,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1094,
@@ -20396,7 +21489,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1095,
@@ -20414,7 +21508,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1096,
@@ -20433,7 +21528,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1097,
@@ -20452,7 +21548,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1098,
@@ -20471,7 +21568,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1099,
@@ -20489,7 +21587,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1100,
@@ -20508,7 +21607,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1101,
@@ -20526,7 +21626,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1102,
@@ -20544,7 +21645,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1103,
@@ -20562,7 +21664,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1104,
@@ -20580,7 +21683,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1105,
@@ -20598,7 +21702,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1106,
@@ -20616,7 +21721,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1107,
@@ -20635,7 +21741,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1108,
@@ -20654,7 +21761,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1109,
@@ -20672,7 +21780,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1110,
@@ -20691,7 +21800,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1111,
@@ -20710,7 +21820,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1112,
@@ -20729,7 +21840,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1113,
@@ -20747,7 +21859,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1114,
@@ -20765,7 +21878,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 1115,
@@ -20783,7 +21897,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1116,
@@ -20802,7 +21917,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1117,
@@ -20821,7 +21937,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1118,
@@ -20840,7 +21957,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1119,
@@ -20858,7 +21976,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 1120,
@@ -20876,7 +21995,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 1121,
@@ -20895,7 +22015,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1122,
@@ -20914,7 +22035,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1123,
@@ -20933,7 +22055,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1124,
@@ -20952,7 +22075,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1125,
@@ -20970,7 +22094,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1126,
@@ -20988,7 +22113,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1127,
@@ -21007,7 +22133,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1128,
@@ -21026,7 +22153,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1129,
@@ -21045,7 +22173,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1130,
@@ -21063,7 +22192,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1131,
@@ -21081,7 +22211,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1132,
@@ -21100,7 +22231,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1133,
@@ -21119,7 +22251,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1134,
@@ -21137,7 +22270,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1135,
@@ -21156,7 +22290,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1136,
@@ -21174,7 +22309,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1137,
@@ -21192,7 +22328,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1138,
@@ -21210,7 +22347,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1139,
@@ -21228,7 +22366,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1140,
@@ -21247,7 +22386,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1141,
@@ -21265,7 +22405,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1142,
@@ -21284,7 +22425,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1143,
@@ -21302,7 +22444,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "서울"
+"sido": "서울",
+"h2": "kw"
 },
 {
 "n": 1144,
@@ -21320,7 +22463,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1145,
@@ -21338,7 +22482,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "q"
 },
 {
 "n": 1146,
@@ -21357,7 +22502,8 @@
 "wave": 4,
 "parent": "",
 "sido": "부산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1147,
@@ -21375,7 +22521,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "kw"
 },
 {
 "n": 1148,
@@ -21394,7 +22541,8 @@
 "wave": 4,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1149,
@@ -21412,7 +22560,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "q"
 },
 {
 "n": 1150,
@@ -21431,7 +22580,8 @@
 "wave": 4,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1151,
@@ -21449,7 +22599,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 1152,
@@ -21468,7 +22619,8 @@
 "wave": 4,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1153,
@@ -21486,7 +22638,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1154,
@@ -21505,7 +22658,8 @@
 "wave": 4,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1155,
@@ -21524,7 +22678,8 @@
 "wave": 4,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1156,
@@ -21543,7 +22698,8 @@
 "wave": 4,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1157,
@@ -21561,7 +22717,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1158,
@@ -21580,7 +22737,8 @@
 "wave": 4,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1159,
@@ -21599,7 +22757,8 @@
 "wave": 4,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1160,
@@ -21618,7 +22777,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1161,
@@ -21637,7 +22797,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1162,
@@ -21655,7 +22816,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1163,
@@ -21674,7 +22836,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1164,
@@ -21693,7 +22856,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1165,
@@ -21711,7 +22875,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1166,
@@ -21730,7 +22895,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1167,
@@ -21749,7 +22915,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1168,
@@ -21767,7 +22934,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1169,
@@ -21785,7 +22953,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1170,
@@ -21804,7 +22973,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1171,
@@ -21822,7 +22992,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1172,
@@ -21840,7 +23011,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1173,
@@ -21858,7 +23030,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1174,
@@ -21876,7 +23049,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1175,
@@ -21895,7 +23069,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1176,
@@ -21914,7 +23089,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1177,
@@ -21932,7 +23108,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1178,
@@ -21950,7 +23127,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1179,
@@ -21969,7 +23147,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1180,
@@ -21988,7 +23167,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1181,
@@ -22007,7 +23187,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1182,
@@ -22025,7 +23206,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1183,
@@ -22043,7 +23225,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1184,
@@ -22061,7 +23244,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1185,
@@ -22080,7 +23264,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1186,
@@ -22098,7 +23283,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1187,
@@ -22116,7 +23302,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1188,
@@ -22135,7 +23322,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1189,
@@ -22154,7 +23342,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1190,
@@ -22172,7 +23361,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1191,
@@ -22191,7 +23381,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1192,
@@ -22209,7 +23400,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1193,
@@ -22228,7 +23420,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1194,
@@ -22247,7 +23440,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1195,
@@ -22266,7 +23460,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1196,
@@ -22285,7 +23480,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1197,
@@ -22303,7 +23499,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1198,
@@ -22321,7 +23518,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1199,
@@ -22340,7 +23538,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1200,
@@ -22358,7 +23557,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1201,
@@ -22376,7 +23576,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1202,
@@ -22395,7 +23596,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1203,
@@ -22414,7 +23616,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1204,
@@ -22433,7 +23636,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1205,
@@ -22452,7 +23656,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1206,
@@ -22471,7 +23676,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1207,
@@ -22490,7 +23696,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1208,
@@ -22508,7 +23715,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1209,
@@ -22526,7 +23734,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1210,
@@ -22544,7 +23753,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1211,
@@ -22562,7 +23772,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1212,
@@ -22581,7 +23792,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1213,
@@ -22600,7 +23812,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1214,
@@ -22619,7 +23832,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1215,
@@ -22637,7 +23851,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1216,
@@ -22656,7 +23871,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1217,
@@ -22674,7 +23890,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1218,
@@ -22692,7 +23909,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1219,
@@ -22710,7 +23928,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1220,
@@ -22729,7 +23948,8 @@
 "wave": 4,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1221,
@@ -22747,7 +23967,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1222,
@@ -22766,7 +23987,8 @@
 "wave": 4,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1223,
@@ -22784,7 +24006,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "q"
 },
 {
 "n": 1224,
@@ -22802,7 +24025,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "q"
 },
 {
 "n": 1225,
@@ -22821,7 +24045,8 @@
 "wave": 4,
 "parent": "",
 "sido": "광주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1226,
@@ -22839,7 +24064,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "kw"
 },
 {
 "n": 1227,
@@ -22858,7 +24084,8 @@
 "wave": 4,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1228,
@@ -22877,7 +24104,8 @@
 "wave": 4,
 "parent": "",
 "sido": "세종",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1229,
@@ -22895,7 +24123,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1230,
@@ -22913,7 +24142,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1231,
@@ -22932,7 +24162,8 @@
 "wave": 4,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1232,
@@ -22951,7 +24182,8 @@
 "wave": 4,
 "parent": "",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1233,
@@ -22970,7 +24202,8 @@
 "wave": 4,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1234,
@@ -22988,7 +24221,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1235,
@@ -23007,7 +24241,8 @@
 "wave": 4,
 "parent": "",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1236,
@@ -23025,7 +24260,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "제주"
+"sido": "제주",
+"h2": "q"
 },
 {
 "n": 1237,
@@ -23044,7 +24280,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1238,
@@ -23062,7 +24299,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1239,
@@ -23081,7 +24319,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1240,
@@ -23100,7 +24339,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1241,
@@ -23119,7 +24359,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1242,
@@ -23138,7 +24379,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1243,
@@ -23157,7 +24399,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1244,
@@ -23175,7 +24418,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1245,
@@ -23193,7 +24437,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1246,
@@ -23211,7 +24456,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1247,
@@ -23229,7 +24475,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1248,
@@ -23247,7 +24494,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1249,
@@ -23265,7 +24513,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1250,
@@ -23283,7 +24532,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1251,
@@ -23302,7 +24552,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1252,
@@ -23321,7 +24572,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1253,
@@ -23339,7 +24591,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1254,
@@ -23358,7 +24611,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1255,
@@ -23376,7 +24630,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1256,
@@ -23395,7 +24650,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1257,
@@ -23414,7 +24670,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1258,
@@ -23432,7 +24689,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1259,
@@ -23451,7 +24709,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1260,
@@ -23470,7 +24729,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1261,
@@ -23488,7 +24748,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1262,
@@ -23507,7 +24768,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1263,
@@ -23525,7 +24787,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1264,
@@ -23543,7 +24806,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1265,
@@ -23562,7 +24826,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1266,
@@ -23581,7 +24846,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1267,
@@ -23599,7 +24865,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1268,
@@ -23618,7 +24885,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1269,
@@ -23637,7 +24905,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1270,
@@ -23655,7 +24924,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 1271,
@@ -23674,7 +24944,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1272,
@@ -23692,7 +24963,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1273,
@@ -23711,7 +24983,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1274,
@@ -23730,7 +25003,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1275,
@@ -23748,7 +25022,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1276,
@@ -23766,7 +25041,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1277,
@@ -23785,7 +25061,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1278,
@@ -23803,7 +25080,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1279,
@@ -23821,7 +25099,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1280,
@@ -23839,7 +25118,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1281,
@@ -23857,7 +25137,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1282,
@@ -23875,7 +25156,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1283,
@@ -23893,7 +25175,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1284,
@@ -23911,7 +25194,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1285,
@@ -23930,7 +25214,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1286,
@@ -23949,7 +25234,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1287,
@@ -23968,7 +25254,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1288,
@@ -23986,7 +25273,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1289,
@@ -24004,7 +25292,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1290,
@@ -24023,7 +25312,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1291,
@@ -24042,7 +25332,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1292,
@@ -24060,7 +25351,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1293,
@@ -24078,7 +25370,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1294,
@@ -24097,7 +25390,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1295,
@@ -24115,7 +25409,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1296,
@@ -24133,7 +25428,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1297,
@@ -24152,7 +25448,8 @@
 "wave": 4,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1298,
@@ -24170,7 +25467,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1299,
@@ -24189,7 +25487,8 @@
 "wave": 4,
 "parent": "",
 "sido": "인천",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1300,
@@ -24207,7 +25506,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "kw"
 },
 {
 "n": 1301,
@@ -24225,7 +25525,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "q"
 },
 {
 "n": 1302,
@@ -24243,7 +25544,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "q"
 },
 {
 "n": 1303,
@@ -24261,7 +25563,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "kw"
 },
 {
 "n": 1304,
@@ -24280,7 +25583,8 @@
 "wave": 4,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1305,
@@ -24298,7 +25602,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "kw"
 },
 {
 "n": 1306,
@@ -24317,7 +25622,8 @@
 "wave": 4,
 "parent": "",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1307,
@@ -24336,7 +25642,8 @@
 "wave": 4,
 "parent": "",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1308,
@@ -24354,7 +25661,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1309,
@@ -24372,7 +25680,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1310,
@@ -24390,7 +25699,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1311,
@@ -24409,7 +25719,8 @@
 "wave": 4,
 "parent": "",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1312,
@@ -24427,7 +25738,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1313,
@@ -24446,7 +25758,8 @@
 "wave": 4,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1314,
@@ -24464,7 +25777,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1315,
@@ -24482,7 +25796,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1316,
@@ -24501,7 +25816,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1317,
@@ -24520,7 +25836,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1318,
@@ -24538,7 +25855,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1319,
@@ -24556,7 +25874,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1320,
@@ -24574,7 +25893,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1321,
@@ -24593,7 +25913,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1322,
@@ -24611,7 +25932,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1323,
@@ -24629,7 +25951,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1324,
@@ -24647,7 +25970,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1325,
@@ -24665,7 +25989,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1326,
@@ -24683,7 +26008,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1327,
@@ -24702,7 +26028,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1328,
@@ -24720,7 +26047,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1329,
@@ -24739,7 +26067,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1330,
@@ -24757,7 +26086,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1331,
@@ -24775,7 +26105,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1332,
@@ -24793,7 +26124,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1333,
@@ -24811,7 +26143,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1334,
@@ -24830,7 +26163,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1335,
@@ -24849,7 +26183,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1336,
@@ -24867,7 +26202,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1337,
@@ -24885,7 +26221,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1338,
@@ -24903,7 +26240,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1339,
@@ -24921,7 +26259,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1340,
@@ -24939,7 +26278,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1341,
@@ -24957,7 +26297,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1342,
@@ -24976,7 +26317,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1343,
@@ -24994,7 +26336,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1344,
@@ -25012,7 +26355,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "q"
 },
 {
 "n": 1345,
@@ -25031,7 +26375,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1346,
@@ -25050,7 +26395,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1347,
@@ -25069,7 +26415,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1348,
@@ -25088,7 +26435,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1349,
@@ -25107,7 +26455,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1350,
@@ -25126,7 +26475,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1351,
@@ -25144,7 +26494,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1352,
@@ -25162,7 +26513,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 1353,
@@ -25181,7 +26533,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1354,
@@ -25199,7 +26552,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1355,
@@ -25217,7 +26571,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1356,
@@ -25235,7 +26590,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1357,
@@ -25253,7 +26609,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1358,
@@ -25271,7 +26628,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1359,
@@ -25290,7 +26648,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1360,
@@ -25308,7 +26667,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1361,
@@ -25327,7 +26687,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1362,
@@ -25346,7 +26707,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1363,
@@ -25364,7 +26726,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1364,
@@ -25382,7 +26745,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "kw"
 },
 {
 "n": 1365,
@@ -25401,7 +26765,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1366,
@@ -25420,7 +26785,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1367,
@@ -25439,7 +26805,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1368,
@@ -25458,7 +26825,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1369,
@@ -25476,7 +26844,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1370,
@@ -25495,7 +26864,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1371,
@@ -25513,7 +26883,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1372,
@@ -25532,7 +26903,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1373,
@@ -25550,7 +26922,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1374,
@@ -25569,7 +26942,8 @@
 "wave": 4,
 "parent": "",
 "sido": "서울",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1375,
@@ -25587,7 +26961,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1376,
@@ -25605,7 +26980,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "인천"
+"sido": "인천",
+"h2": "q"
 },
 {
 "n": 1377,
@@ -25623,7 +26999,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "부산"
+"sido": "부산",
+"h2": "q"
 },
 {
 "n": 1378,
@@ -25641,7 +27018,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대구"
+"sido": "대구",
+"h2": "q"
 },
 {
 "n": 1379,
@@ -25659,7 +27037,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "광주"
+"sido": "광주",
+"h2": "kw"
 },
 {
 "n": 1380,
@@ -25677,7 +27056,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "대전"
+"sido": "대전",
+"h2": "kw"
 },
 {
 "n": 1381,
@@ -25696,7 +27076,8 @@
 "wave": 4,
 "parent": "",
 "sido": "울산",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1382,
@@ -25714,7 +27095,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "세종"
+"sido": "세종",
+"h2": "q"
 },
 {
 "n": 1383,
@@ -25732,7 +27114,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1384,
@@ -25750,7 +27133,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 1385,
@@ -25769,7 +27153,8 @@
 "wave": 4,
 "parent": "",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1386,
@@ -25787,7 +27172,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "전북"
+"sido": "전북",
+"h2": "q"
 },
 {
 "n": 1387,
@@ -25806,7 +27192,8 @@
 "wave": 4,
 "parent": "",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1388,
@@ -25824,7 +27211,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1389,
@@ -25842,7 +27230,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1390,
@@ -25861,7 +27250,8 @@
 "wave": 4,
 "parent": "",
 "sido": "제주",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1391,
@@ -25879,7 +27269,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1392,
@@ -25898,7 +27289,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1393,
@@ -25917,7 +27309,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1394,
@@ -25936,7 +27329,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1395,
@@ -25955,7 +27349,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1396,
@@ -25974,7 +27369,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1397,
@@ -25993,7 +27389,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1398,
@@ -26011,7 +27408,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1399,
@@ -26030,7 +27428,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1400,
@@ -26049,7 +27448,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1401,
@@ -26068,7 +27468,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1402,
@@ -26087,7 +27488,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1403,
@@ -26105,7 +27507,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1404,
@@ -26123,7 +27526,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1405,
@@ -26141,7 +27545,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1406,
@@ -26159,7 +27564,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "kw"
 },
 {
 "n": 1407,
@@ -26178,7 +27584,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1408,
@@ -26197,7 +27604,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1409,
@@ -26216,7 +27624,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1410,
@@ -26234,7 +27643,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1411,
@@ -26253,7 +27663,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1412,
@@ -26272,7 +27683,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1413,
@@ -26291,7 +27703,8 @@
 "wave": 4,
 "parent": "경기",
 "sido": "경기",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1414,
@@ -26309,7 +27722,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1415,
@@ -26327,7 +27741,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1416,
@@ -26345,7 +27760,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1417,
@@ -26363,7 +27779,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경기",
-"sido": "경기"
+"sido": "경기",
+"h2": "q"
 },
 {
 "n": 1418,
@@ -26382,7 +27799,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1419,
@@ -26400,7 +27818,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "강원",
-"sido": "강원"
+"sido": "강원",
+"h2": "kw"
 },
 {
 "n": 1420,
@@ -26419,7 +27838,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1421,
@@ -26438,7 +27858,8 @@
 "wave": 4,
 "parent": "강원",
 "sido": "강원",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1422,
@@ -26457,7 +27878,8 @@
 "wave": 4,
 "parent": "충북",
 "sido": "충북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1423,
@@ -26475,7 +27897,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "kw"
 },
 {
 "n": 1424,
@@ -26493,7 +27916,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충북",
-"sido": "충북"
+"sido": "충북",
+"h2": "q"
 },
 {
 "n": 1425,
@@ -26512,7 +27936,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1426,
@@ -26530,7 +27955,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1427,
@@ -26549,7 +27975,8 @@
 "wave": 4,
 "parent": "충남",
 "sido": "충남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1428,
@@ -26567,7 +27994,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "kw"
 },
 {
 "n": 1429,
@@ -26585,7 +28013,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "충남",
-"sido": "충남"
+"sido": "충남",
+"h2": "q"
 },
 {
 "n": 1430,
@@ -26604,7 +28033,8 @@
 "wave": 4,
 "parent": "전북",
 "sido": "전북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1431,
@@ -26622,7 +28052,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1432,
@@ -26640,7 +28071,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전북",
-"sido": "전북"
+"sido": "전북",
+"h2": "kw"
 },
 {
 "n": 1433,
@@ -26658,7 +28090,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1434,
@@ -26677,7 +28110,8 @@
 "wave": 4,
 "parent": "전남",
 "sido": "전남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1435,
@@ -26695,7 +28129,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1436,
@@ -26713,7 +28148,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "q"
 },
 {
 "n": 1437,
@@ -26731,7 +28167,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "전남",
-"sido": "전남"
+"sido": "전남",
+"h2": "kw"
 },
 {
 "n": 1438,
@@ -26750,7 +28187,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1439,
@@ -26768,7 +28206,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1440,
@@ -26787,7 +28226,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 },
 {
 "n": 1441,
@@ -26806,7 +28246,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1442,
@@ -26825,7 +28266,8 @@
 "wave": 4,
 "parent": "경북",
 "sido": "경북",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1443,
@@ -26843,7 +28285,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경북",
-"sido": "경북"
+"sido": "경북",
+"h2": "q"
 },
 {
 "n": 1444,
@@ -26862,7 +28305,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1445,
@@ -26880,7 +28324,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1446,
@@ -26899,7 +28344,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "q"
 },
 {
 "n": 1447,
@@ -26917,7 +28363,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "q"
 },
 {
 "n": 1448,
@@ -26935,7 +28382,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1449,
@@ -26953,7 +28401,8 @@
 "prio": 2,
 "wave": 4,
 "parent": "경남",
-"sido": "경남"
+"sido": "경남",
+"h2": "kw"
 },
 {
 "n": 1450,
@@ -26972,7 +28421,8 @@
 "wave": 4,
 "parent": "경남",
 "sido": "경남",
-"mode": "compose"
+"mode": "compose",
+"h2": "kw"
 }
 ],
 "sido": [

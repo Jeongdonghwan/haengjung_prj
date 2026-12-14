@@ -1,5 +1,9 @@
 import Link from 'next/link';
 import { Actions, PhotoTop } from '../components/Common';
+import { BRAND } from '../lib/site';
+
+// 404 title 은 메인과 다르게(2026-12-15) — 메인 title 이 404 에 찍히면 검색엔진이 같은 문서로 본다
+export const metadata = { title: `페이지를 찾을 수 없습니다 | ${BRAND}`, robots: { index: false } };
 
 export default function NotFound() {
   return (

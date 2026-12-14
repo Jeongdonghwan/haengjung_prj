@@ -3,9 +3,9 @@ import Link from 'next/link';
 import { isLive } from '../../../lib/links';
 import { notFound } from 'next/navigation';
 import { getPosts, getPost, postPath, postEncodedPath, ogKey } from '../../../lib/blog';
-import { breadcrumbJsonLd } from '../../../lib/jsonld';
+import { authorJsonLd, breadcrumbJsonLd } from '../../../lib/jsonld';
 import { Actions, IconArrow, JsonLd, PhotoTop } from '../../../components/Common';
-import { BRAND, SITE_URL, shareMeta } from '../../../lib/site';
+import { BRAND, OFFICE, SITE_URL, shareMeta } from '../../../lib/site';
 
 export const dynamicParams = false;
 
@@ -56,7 +56,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
           datePublished: p.publishedAt, dateModified: p.publishedAt,
           image: `${SITE_URL}/og/${encodeURIComponent(ogKey(p))}.jpg`,
           mainEntityOfPage: `${SITE_URL}${path}`,
-          author: { '@id': `${SITE_URL}/#business` },
+          author: authorJsonLd(),
           publisher: { '@id': `${SITE_URL}/#business` },
           keywords: p.keyword,
         },
@@ -64,7 +64,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
       <PhotoTop className="page-hero">
         <nav className="crumbs" aria-label="경로"><Link prefetch={false} href="/">홈</Link><span>/</span><Link prefetch={false} href="/blog/">글</Link></nav>
         <h1 className="page-title">{p.title}</h1>
-        <p className="page-lead">{fmt(p.publishedAt)} · {BRAND}</p>
+        <p className="page-lead">{fmt(p.publishedAt)} · {BRAND} 대표 행정사 {OFFICE.ceo}</p>
       </PhotoTop>
       <div className="wrap content">
         <article className="prose post">

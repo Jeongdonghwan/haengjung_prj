@@ -60,7 +60,8 @@ def request(p):
     user = (f"키워드: {kw}\n슬러그: {p['slug']}\n주제 묶음: {p['service']}\n이 쪽의 사실:\n{facts(p)}\n"
             f"h1sub 글자 수: 공백 포함 {max(6, mx - 7)}~{mx - 3}자 (넘으면 미달 — 쓰고 나서 한 글자씩 세어 볼 것)\n글의 각도: {ANGLES[(p['n'] * 7 + len(kw)) % len(ANGLES)]}\n\n"
             f"위 키워드의 글 한 편을 JSON 으로 써 주세요. 꼭 지킬 것: 절은 7개 또는 8개(9개 금지), 절마다 4~5문장으로 채워 전체가 공백 빼고 1,900자 안팎(1,700자 미만은 미달), "
-            f"첫 절과 마지막 절 제목에 '{kw}' 를 글자 그대로, 마지막 절 본문에 전화 {PHONE}, FAQ 답은 2문장 이상이고 첫 문장은 14자 이상의 온전한 문장('네, 가능합니다.' 같은 짧은 답 금지). 질문형 절 제목은 물음표로 끝낼 것.")
+            + (f"절 제목 가운데 4개 이상(첫 절과 마지막 절 포함)에 '{kw}' 를 글자 그대로, " if p.get('h2') == 'kw' else f"첫 절과 마지막 절 제목에만 '{kw}' 를 글자 그대로(나머지 절 제목에는 키워드 전체를 넣지 않는다), ")
+            + f"마지막 절 본문에 전화 {PHONE}, FAQ 답은 2문장 이상이고 첫 문장은 14자 이상의 온전한 문장('네, 가능합니다.' 같은 짧은 답 금지). 질문형 절 제목은 물음표로 끝낼 것.")
     return dict(model=MODEL, max_tokens=8000, output_config={'effort': EFFORT},
                 system=[{'type': 'text', 'text': (ROOT / 'scripts/write_brief.md').read_text(encoding='utf-8'), 'cache_control': {'type': 'ephemeral'}}],
                 messages=[{'role': 'user', 'content': user}])
@@ -82,7 +83,9 @@ def check(p, d):
     S = d['sections']
     if not 7 <= len(S) <= 8: bad.append(f'절 {len(S)}개')
     if kw not in S[0]['h'] or kw not in S[-1]['h']: bad.append('첫·끝 절 제목에 키워드 없음')
-    if sum(kw in s['h'] for s in S) > 2: bad.append('키워드 h2 2개 초과')
+    nk = sum(kw in s['h'] for s in S)   # 소제목 실험(build_pages.py h2): 'kw' 4개 이상 / 'q' 2개 이하
+    if p.get('h2') == 'kw' and nk < 4: bad.append('키워드 h2 4개 미만')
+    if p.get('h2') != 'kw' and nk > 2: bad.append('키워드 h2 2개 초과')
     if not any(s['h'].endswith('?') for s in S): bad.append('질문형 절 없음')
     if len(d['faq']) != 5: bad.append(f"FAQ {len(d['faq'])}개")
     for q in d['faq']:

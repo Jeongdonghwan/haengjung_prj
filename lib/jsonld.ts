@@ -30,8 +30,11 @@ export const businessJsonLd = () => ({
   knowsAbout: ['음주운전 면허취소 구제', '운전면허 행정심판', '운전면허 이의신청', '집행정지', '면허정지', '숙취운전'],
 });
 
+// 작성·검토자 — 대표 행정사(키워드 페이지·블로그 글). 소개 페이지 /about/ 에 등록번호·사업자번호
+export const authorJsonLd = () => ({ '@type': 'Person', name: OFFICE.ceo, jobTitle: '대표 행정사', url: `${SITE_URL}/about/`, worksFor: { '@id': `${SITE_URL}/#business` } });
+
 // 키워드 페이지 — 수정일만(게시일 없음, composer-patterns §5-4). 값은 사이트맵 lastmod·화면 <time> 과 같은 UPDATED
-export const webPageJsonLd = (o: { name: string; description: string; path: string }) => ({
+export const webPageJsonLd = (o: { name: string; description: string; path: string; author?: boolean }) => ({
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: o.name,
@@ -40,6 +43,7 @@ export const webPageJsonLd = (o: { name: string; description: string; path: stri
   dateModified: UPDATED,
   inLanguage: 'ko',
   isPartOf: { '@id': `${SITE_URL}/#website` },
+  ...(o.author ? { author: authorJsonLd(), reviewedBy: authorJsonLd() } : {}),
 });
 
 export const webSiteJsonLd = () => ({

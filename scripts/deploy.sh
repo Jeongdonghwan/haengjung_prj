@@ -13,6 +13,7 @@ rm -rf out/_none out/_none.txt out/area/_none out/area/_none.txt out/blog/_none 
 grep -q "$URL" out/sitemap.xml || { echo "sitemap에 도메인이 없음"; exit 1; }
 PY=$(command -v python3 || command -v python)
 $PY -I scripts/postbuild.py out   # sitemap 나누기·llms.txt
+$PY -I scripts/x_info.py out      # 업체 정보 일치·블로그 날짜·한 페이지 안 같은 문장 — 어긋나면 멈춘다(2026-12-15)
 # 열린 페이지가 쓰는 og 이미지만 남긴다 (안 열린 키워드 파일명 노출·용량 방지)
 $PY -I - <<'PY'
 import json

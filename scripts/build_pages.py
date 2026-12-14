@@ -5,6 +5,7 @@
 - kw = 띄어 쓴 표기(화면·title), slug = kw 의 공백을 '-' 로(수치의 '.' 과 '%' 는 뺀다 — 주소 끝에 점이 있으면 Next 가 파일로 본다).
 - service = 주제 묶음 6개(lib/svc.ts SVC 키 = /service/<키>/). city = 지역 허브(/area/<지역>/), 지역 없는 쪽은 ''.
 - mode: 반반 실험(seo-experiment 실험 3) — slug 의 md5 홀짝으로 'compose'(조합기 글, lib/combo.ts) / 없음(새로 쓴 글, content/pages). 사람이 고르지 않는다.
+- h2: 소제목 실험 — 'h2:'+slug 의 md5 홀짝으로 'kw'(키워드 든 소제목) / 'q'(키워드 거의 없는 소제목). mode 와 독립이라 네 묶음.
 - wave: 4묶음(오픈일·2일·4일·6일, 누적 25→50→75→100%).
 """
 import hashlib, json, re, sys
@@ -109,6 +110,8 @@ for i, p in enumerate(order, 1):
     for k in ('bac', 'dist'):
         if k in p: q[k] = p[k]
     if int(hashlib.md5(slug.encode()).hexdigest(), 16) % 2: q['mode'] = 'compose'
+    # 소제목 실험(2026-12-15 사용자 결정): mode 와 따로 던진 동전 — 'kw' = 절 제목 4개 이상에 키워드, 'q' = 키워드 2개 이하(질문형·주제어)
+    q['h2'] = 'q' if int(hashlib.md5(('h2:' + slug).encode()).hexdigest(), 16) % 2 else 'kw'
     pages.append(q)
 
 cities = {s: [s] + CITY.get(s, '').split() for s in SIDO}

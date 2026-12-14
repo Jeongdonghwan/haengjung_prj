@@ -9,6 +9,7 @@ export interface Page {
   word: string; service: string; mod: string; unit: string; prio: number; wave: number; parent: string; sido: string;
   bac?: number;    // 혈중알코올농도 쪽(unit '수치')
   dist?: number;   // '50미터 음주운전' 쪽(운전 거리)
+  h2?: string;     // 소제목 실험: 'kw' = 절 제목 4개 이상에 키워드 / 'q' = 2개 이하 (mode 와 독립, build_pages.py)
   mode?: string;   // 'compose' = 조합기 글(lib/combo.ts). 없으면 새로 쓴 글(content/pages) — 반반 실험, slug 해시 홀짝
 }
 

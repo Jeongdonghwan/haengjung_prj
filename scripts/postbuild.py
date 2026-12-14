@@ -32,9 +32,22 @@ def head(f):
     return html.unescape(ti.group(1)).strip() if ti else '', html.unescape(de.group(1)) if de else ''
 
 
+IMG_NS = 'http://www.google.com/schemas/sitemap-image/1.1'
+OUT = ''
+
+
+def image(u):
+    """이미지 사이트맵(2026-12-15): 그 주소의 og 썸네일이 out/og 에 있으면 붙인다. / → home, /area/x/ → area-x, /x/ → x"""
+    if not OUT: return ''
+    parts = [x for x in urllib.parse.unquote(urllib.parse.urlparse(u).path).split('/') if x]
+    key = 'home' if not parts else '-'.join(parts)
+    f = os.path.join(OUT, 'og', key + '.jpg')
+    return f'<image:image><image:loc>{html.escape(u.split("/", 3)[0] + "//" + u.split("/", 3)[2])}/og/{urllib.parse.quote(key)}.jpg</image:loc></image:image>' if os.path.isfile(f) else ''
+
+
 def urlset(entries):
-    rows = ''.join(f'<url><loc>{html.escape(u)}</loc><lastmod>{d}</lastmod></url>\n' for u, d in entries)
-    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="{NS}">\n{rows}</urlset>\n'
+    rows = ''.join(f'<url><loc>{html.escape(u)}</loc><lastmod>{d}</lastmod>{image(u)}</url>\n' for u, d in entries)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="{NS}" xmlns:image="{IMG_NS}">\n{rows}</urlset>\n'
 
 
 def ops(proj, today):
@@ -63,6 +76,8 @@ def ops(proj, today):
 
 
 def main(out, state_path):
+    global OUT
+    OUT = out
     proj = os.path.dirname(os.path.abspath(out))
     src = open(os.path.join(out, 'sitemap.xml'), encoding='utf-8').read()
     if '<sitemapindex' in src: raise SystemExit('sitemap.xml 이 이미 색인 파일 — 빌드 직후에만 돌린다')
@@ -100,6 +115,14 @@ def main(out, state_path):
     recent = sorted(blog, key=lambda x: x[1], reverse=True)[:20]
     llms = [f'# {title}', '', f'> {desc}', '', '## 주요 페이지'] + [link(u) for u, _ in core[:60]]
     if recent: llms += ['', '## 최근 글'] + [link(u) for u, _ in recent]
+    # 사무소 정보 — lib/site.ts 값 그대로(화면·JSON-LD 와 같은 값인지 scripts/x_info.py 가 검사, 2026-12-15)
+    st = open(site_ts, encoding='utf-8').read() if os.path.exists(site_ts) else ''
+    g = lambda k: (re.search(rf"{k}:\s*'([^']*)'", st) or [None, ''])[1]
+    brand = (re.search(r"BRAND\s*=\s*'([^']*)'", st) or [None, ''])[1]
+    if brand:
+        info = [f'- 상호: {brand}', f'- 대표: {g("ceo")}', f'- 전화: {g("phone")} ({g("hours")})', f'- 사업자등록번호: {g("bizNo")}', f'- 주소: {g("address")}']
+        if g('regNo'): info.insert(2, f'- 행정사 등록번호: {g("regNo")}')
+        llms += ['', '## 사무소 정보'] + info
     llms += ['', '## 사이트맵', f'- {base}/sitemap.xml']
     open(os.path.join(out, 'llms.txt'), 'w', encoding='utf-8', newline='\n').write('\n'.join(llms) + '\n')
     json.dump(ops(proj, today), open(os.path.join(out, '.ops.json'), 'w', encoding='utf-8'), ensure_ascii=False)

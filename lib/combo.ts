@@ -398,11 +398,29 @@ function distParts(p: Page, at: <T>(a: T[], salt: string) => T) {
   };
 }
 
+const Q_H: Record<string, string> = {
+  '{kw}가 되는 세 가지 경우': '면허가 취소되는 경우는 어떤 때인가요?',
+  '{kw}에서 살펴보는 내용': '행정심판에서는 무엇을 살펴보나요?',
+  '{kw}가 맡는 일의 범위': '행정사는 어디까지 맡나요?',
+  '{kw}에서 달라지는 점': '숙취 사건은 무엇이 다른가요?',
+  '{kw}이 음주운전이 되는 기준': '다음 날 아침에도 음주운전이 되나요?',
+  '{kw}는 어떻게 정해질까': '수치는 어떻게 정해지나요?',
+  '{kw}이 정해지는 과정': '벌금은 어떤 과정으로 정해지나요?',
+  '{kw}가 필요한 일과 아닌 일': '변호사가 꼭 필요한 일은 무엇인가요?',
+  '{kw}를 찾는 분께 드리는 구분': '변호사와 행정사, 누구를 찾아야 하나요?',
+  '{kw}에서 먼저 갈리는 것': '사고가 나면 무엇부터 갈리나요?',
+  '{kw}에 들어가야 할 것': '반성문에는 무엇을 적어야 하나요?',
+  '{kw}이 처리되는 방식': '자전거 음주는 어떻게 처리되나요?',
+  '{kw}과 킥보드 음주의 차이': '킥보드 음주와는 무엇이 다른가요?',
+};
+
 export function composed(p: Page) {
   const at = <T,>(a: T[], salt: string, k = 0): T => a[(seedOf(`${p.slug}::${salt}`) + k) % a.length];
   const vars: Record<string, string> = { kw: p.kw, pl: p.label };
   const fill = (t: string) => law(t).replace(/\{(kw|pl)\}(으로|은|는|이|가|을|를)?/g, (_, k, jo) => (jo ? j(vars[k], jo) : vars[k]));
-  const hp = (x: HP) => ({ h: fill(x.h), p: fill(x.p) });
+  // 소제목 실험 'q' 묶음: 절 제목에서 키워드를 뺀다 — 앞에 붙은 '{kw} '·'{kw}, ' 는 떼고, 조사가 붙은 틀은 질문형으로 바꾼다
+  const noKw = (h: string) => Q_H[h] || h.replace(/^\{kw\},? /, '').replace(`${p.kw}, `, '');   // 수치·거리 쪽은 키워드가 이미 들어간 채로 온다
+  const hp = (x: HP) => ({ h: fill(p.h2 === 'q' ? noKw(x.h) : x.h), p: fill(x.p) });
 
   let head: { sub: string; lead: string; summary: string; first: HP; fact: HP };
   if (p.unit === '수치') head = bacParts(p, at);

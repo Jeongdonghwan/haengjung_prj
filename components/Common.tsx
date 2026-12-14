@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { BRAND, CONTACT, OFFICE, UPDATED, tel } from '../lib/site';
 import { SVC, SVC_ORDER } from '../lib/svc';
+import { SIDO, openCities } from '../lib/data';
 import { Case, CASE_NOTE } from '../lib/photos';
 
 export const JsonLd = ({ data }: { data: object | object[] }) => (
@@ -43,10 +44,10 @@ export const PhotoTop = ({ children, className = '', alt = '' }: { children: Rea
   </section>
 );
 
-// 섹션 머리: 번호 + 제목, 위쪽 선이 그려지며 등장
-export const SectionHead = ({ no, title, sub }: { no: string; title: React.ReactNode; sub?: string }) => (
+// 섹션 머리: 작은 영문 라벨(금색) + 제목 + 설명, 가운데 정렬 — 원 사이트와 같은 머리
+export const SectionHead = ({ eye, title, sub }: { eye: string; title: React.ReactNode; sub?: string }) => (
   <header className="sh" data-reveal>
-    <span className="sh-no">{no}</span>
+    <span className="sh-eye">{eye}</span>
     <h2>{title}</h2>
     {sub && <p>{sub}</p>}
   </header>
@@ -78,7 +79,7 @@ export const Header = () => (
     <div className="wrap header-inner">
       <Link href="/" className="logo" aria-label={`${BRAND} 홈`} prefetch={false}>
         <img className="logo-img" src="/img/logo-white.png" alt={`${BRAND} 로고`} width={424} height={336} />
-        <span className="logo-text"><small>행정사사무소</small><b>슬기</b></span>
+        <span className="logo-text"><b><span>행정사사무소</span> 슬기</b><small>ADMINISTRATIVE ATTORNEYS OFFICE</small></span>
       </Link>
       <nav className="nav" aria-label="주 메뉴">
         {NAV.map(([h, t]) => h !== '/service/' ? <Link key={h} href={h} className="hide-m" prefetch={false}>{t}</Link> : (
@@ -89,7 +90,8 @@ export const Header = () => (
             </div>
           </div>
         ))}
-        <a href={tel} className="nav-call" aria-label={`전화 ${CONTACT.phone}`}><IconPhone /><span>{CONTACT.phone}</span></a>
+        <a href={tel} className="nav-tel" aria-label={`전화 ${CONTACT.phone}`}><IconPhone /><span>{CONTACT.phone}</span></a>
+        <a href="/#consult" className="nav-call hide-m">무료 상담</a>
       </nav>
     </div>
     <nav className="wrap nav-m" aria-label="모바일 메뉴">
@@ -97,6 +99,9 @@ export const Header = () => (
     </nav>
   </header>
 );
+
+// 바닥글 지역 줄 — 시·도만, 시·군은 /area/ 허브에
+const openSido = SIDO.filter((x) => openCities(x).length > 0);
 
 export const Footer = () => (
   <footer className="site-footer">
@@ -113,6 +118,7 @@ export const Footer = () => (
         <div><dt>메뉴</dt><dd><Link href="/about/" prefetch={false}>사무소 소개</Link> · <Link href="/service/" prefetch={false}>구제 안내</Link> · <Link href="/area/" prefetch={false}>지역별</Link> · <Link href="/qna/" prefetch={false}>자주 묻는 질문</Link> · <Link href="/blog/" prefetch={false}>글</Link> · <a href="/rss.xml">RSS</a></dd></div>
       </dl>
     </div>
+    {openSido.length > 0 && <p className="wrap foot-area">지역별 안내: {openSido.map((x, i) => <span key={x}>{i > 0 && ' · '}<Link href={`/area/#${x}`} prefetch={false}>{x}</Link></span>)}</p>}
     <div className="wrap foot-bottom">© {new Date().getFullYear()} {BRAND} · 최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></div>
   </footer>
 );

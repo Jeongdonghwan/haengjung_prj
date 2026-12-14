@@ -32,7 +32,7 @@ export default function AreaIndex() {
           {SIDO.map((s) => {
             const cs = openCities(s);
             return cs.length > 0 && (
-              <div className="area-block" key={s}>
+              <div className="area-block" id={s} key={s}>
                 <h2 className="area-h">{cs.includes(s) ? <Link href={cityPath(s)} prefetch={false}>{s}<IconArrow /></Link> : s}</h2>
                 <ul className="area-list">
                   {cs.filter((c) => c !== s).map((c) => <li key={c}><Link href={cityPath(c)} prefetch={false}>{c} <small>{OPEN_PAGES.filter((p) => p.city === c).length}쪽</small></Link></li>)}
