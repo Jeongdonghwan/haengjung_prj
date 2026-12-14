@@ -1,0 +1,1876 @@
+{
+  "checked": "2026-12-14",
+  "sources": {
+    "경찰": [
+      "https://www.law.go.kr/법령/경찰청과그소속기관직제시행규칙",
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079"
+    ],
+    "법원": [
+      "https://www.law.go.kr/법령/각급법원의설치와관할구역에관한법률",
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=149628071"
+    ],
+    "공소청(옛 검찰청)": [
+      "https://www.law.go.kr/법령/공소청법",
+      "https://www.law.go.kr/법령/공소청과그소속기관직제",
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+    ],
+    "운전면허시험장": [
+      "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+      "https://www.safedriving.or.kr/main.do"
+    ]
+  },
+  "notes": [
+    "경찰서·시도경찰청: 「경찰청과 그 소속기관 직제 시행규칙」[시행 2026. 10. 1., 행정안전부령 제644호] 별표 1·별표 2(2026. 6. 30. 개정) PDF 원문. agency 는 줄임 이름, agency_full 은 별표 1의 정식 명칭.",
+    "법원: 「각급 법원의 설치와 관할구역에 관한 법률」[시행 2026. 3. 17., 법률 제21484호] 별표 3 PDF 원문. 김해지원·세종지방법원·인천지방법원 북부지원 등은 아직 시행 전인 개정분(2028~2032년 시행 예정 연혁)이라 반영하지 않음.",
+    "prosecutor: 검찰청법은 2026-10-02 폐지되고 「공소청법」이 시행되어 지방검찰청·지청은 지방공소청·지청이 됨. 이름은 「공소청의 위치와 각급 공소청 및 지청의 명칭 및 위치에 관한 규정」[시행 2026. 10. 2.] 별표, 관할은 공소청법 제3조제4항(법원·지원 관할구역에 따름).",
+    "운전면허시험장: 한국도로교통공단 누리집 시험장 안내(27곳). 주소는 누리집 표기 그대로.",
+    "license 배정 기준: 시험장이 그 시에 있으면 그곳, 시험장이 있는 시·군과 맞닿아 있으면 그곳, 그 밖에는 같은 시·도의 시험장 전부(경기는 남부청 관할 시는 용인·안산, 북부청 관할 시는 의정부). 속초(강릉)·목포(전남)·여수(광양)는 같은 시·도 안 거리로 판단. 공단이 지역별 지정 시험장을 안내한 자료는 찾지 못함.",
+    "광주·전남: 현재 전남광주통합특별시(통합 시행일 자체는 따로 확인하지 않음)(경찰청 직제 시행규칙 별표, 공소청 명칭 규정 별표, 도로교통공단 주소 표기로 확인). full 은 현행 이름, kind 는 \"통합특별시\"."
+  ],
+  "license_all": [
+    {
+      "name": "강남운전면허시험장",
+      "addr": "서울특별시 강남구 테헤란로 114길 23"
+    },
+    {
+      "name": "도봉운전면허시험장",
+      "addr": "서울특별시 노원구 동일로 1449 (상계동)"
+    },
+    {
+      "name": "강서운전면허시험장",
+      "addr": "서울특별시 강서구 남부순환로 171번지 (외발산동 425번지)"
+    },
+    {
+      "name": "서부운전면허시험장",
+      "addr": "서울특별시 마포구 월드컵로42길 13 (상암동 438)"
+    },
+    {
+      "name": "부산남부운전면허시험장",
+      "addr": "부산광역시 남구 용호로 16(용호동 산 45-3번지)"
+    },
+    {
+      "name": "부산북부운전면허시험장",
+      "addr": "부산광역시 사상구 사상로 367번길 35"
+    },
+    {
+      "name": "대구운전면허시험장",
+      "addr": "대구광역시 북구 태암남로 38 (태전동 1076-1번지)"
+    },
+    {
+      "name": "인천운전면허시험장",
+      "addr": "인천시 남동구 아암대로 1247 (고잔동 512-12)"
+    },
+    {
+      "name": "용인운전면허시험장",
+      "addr": "경기도 용인시 기흥구 용구대로 2267 (신갈동)"
+    },
+    {
+      "name": "안산운전면허시험장",
+      "addr": "경기도 안산시 단원구 순환로 352 (와동)"
+    },
+    {
+      "name": "의정부운전면허시험장",
+      "addr": "경기도 의정부시 금오로109번길 55"
+    },
+    {
+      "name": "춘천운전면허시험장",
+      "addr": "강원특별자치도 춘천시 신북읍 신북로 247"
+    },
+    {
+      "name": "강릉운전면허시험장",
+      "addr": "강릉시 사천면 중앙서로 464"
+    },
+    {
+      "name": "원주운전면허시험장",
+      "addr": "강원특별자치도 원주시 호저면 사제로 596"
+    },
+    {
+      "name": "태백운전면허시험장",
+      "addr": "강원특별자치도 태백시 수아밭길 166(화전동)"
+    },
+    {
+      "name": "청주운전면허시험장",
+      "addr": "충북 청주시 상당구 가덕면 교육원로 131-20"
+    },
+    {
+      "name": "충주운전면허시험장",
+      "addr": "충북 충주시 대가주 1길 16 (가주동 1-7번지)"
+    },
+    {
+      "name": "예산운전면허시험장",
+      "addr": "충남 예산군 오가면 국사봉로 500"
+    },
+    {
+      "name": "대전운전면허시험장",
+      "addr": "대전광역시 동구 산서로 1660번길 90(대별동)"
+    },
+    {
+      "name": "전북운전면허시험장",
+      "addr": "전북특별자치도 전주시 덕진구 팔복로 359(여의동 1136)"
+    },
+    {
+      "name": "전남운전면허시험장",
+      "addr": "전남광주 나주시 내영산2길 49번지(삼영동 189번지)"
+    },
+    {
+      "name": "광양운전면허시험장",
+      "addr": "전남 광양시 광양읍 대학로 11"
+    },
+    {
+      "name": "문경운전면허시험장",
+      "addr": "경북 문경시 신기공단1길 12"
+    },
+    {
+      "name": "포항운전면허시험장",
+      "addr": "경상북도 포항시 남구 오천읍 냉천로 656"
+    },
+    {
+      "name": "마산운전면허시험장",
+      "addr": "경상남도 창원시 마산합포구 진동면 진북산업로 90-1"
+    },
+    {
+      "name": "울산운전면허시험장",
+      "addr": "울산광역시 울주군 상북면 봉화로 342(천전리532-1)"
+    },
+    {
+      "name": "제주운전면허시험장",
+      "addr": "제주특별자치도 제주시 애월읍 평화로 2072 (소길리 산 211-4)"
+    }
+  ],
+  "regions": [
+    {
+      "name": "서울",
+      "full": "서울특별시",
+      "kind": "특별시",
+      "sido": "서울",
+      "agency": "서울경찰청",
+      "agency_full": "서울특별시경찰청",
+      "stations": [],
+      "license": [
+        "강남운전면허시험장",
+        "도봉운전면허시험장",
+        "강서운전면허시험장",
+        "서부운전면허시험장"
+      ],
+      "court": "서울중앙지방법원·서울동부지방법원·서울남부지방법원·서울북부지방법원·서울서부지방법원",
+      "prosecutor": "서울중앙지방공소청·서울동부지방공소청·서울남부지방공소청·서울북부지방공소청·서울서부지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "경기",
+      "full": "경기도",
+      "kind": "도",
+      "sido": "경기",
+      "agency": "경기남부경찰청·경기북부경찰청",
+      "agency_full": "경기도남부경찰청·경기도북부경찰청",
+      "stations": [],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장",
+        "의정부운전면허시험장"
+      ],
+      "court": "수원지방법원·의정부지방법원·인천지방법원",
+      "prosecutor": "수원지방공소청·의정부지방공소청·인천지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=149628071",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "부천시·김포시는 인천지방법원 부천지원 관할이라 인천지방법원을 함께 적음."
+    },
+    {
+      "name": "인천",
+      "full": "인천광역시",
+      "kind": "광역시",
+      "sido": "인천",
+      "agency": "인천경찰청",
+      "agency_full": "인천광역시경찰청",
+      "stations": [],
+      "license": [
+        "인천운전면허시험장"
+      ],
+      "court": "인천지방법원",
+      "prosecutor": "인천지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=149628071",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "부산",
+      "full": "부산광역시",
+      "kind": "광역시",
+      "sido": "부산",
+      "agency": "부산경찰청",
+      "agency_full": "부산광역시경찰청",
+      "stations": [],
+      "license": [
+        "부산남부운전면허시험장",
+        "부산북부운전면허시험장"
+      ],
+      "court": "부산지방법원",
+      "prosecutor": "부산지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "대구",
+      "full": "대구광역시",
+      "kind": "광역시",
+      "sido": "대구",
+      "agency": "대구경찰청",
+      "agency_full": "대구광역시경찰청",
+      "stations": [],
+      "license": [
+        "대구운전면허시험장"
+      ],
+      "court": "대구지방법원",
+      "prosecutor": "대구지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "광주",
+      "full": "전남광주통합특별시",
+      "kind": "통합특별시",
+      "sido": "광주",
+      "agency": "광주경찰청",
+      "agency_full": "광주경찰청",
+      "stations": [],
+      "license": [
+        "전남운전면허시험장"
+      ],
+      "court": "광주지방법원",
+      "prosecutor": "광주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 광주광역시는 전남광주통합특별시의 동구·서구·남구·북구·광산구가 됨(경찰청 직제 시행규칙 별표 1·2, 2026. 6. 30. 개정). 이 항목은 옛 광주광역시 지역. 관할 안에 운전면허시험장이 없어 맞닿은 나주의 전남운전면허시험장을 적음."
+    },
+    {
+      "name": "대전",
+      "full": "대전광역시",
+      "kind": "광역시",
+      "sido": "대전",
+      "agency": "대전경찰청",
+      "agency_full": "대전광역시경찰청",
+      "stations": [],
+      "license": [
+        "대전운전면허시험장"
+      ],
+      "court": "대전지방법원",
+      "prosecutor": "대전지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "울산",
+      "full": "울산광역시",
+      "kind": "광역시",
+      "sido": "울산",
+      "agency": "울산경찰청",
+      "agency_full": "울산광역시경찰청",
+      "stations": [],
+      "license": [
+        "울산운전면허시험장"
+      ],
+      "court": "울산지방법원",
+      "prosecutor": "울산지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "세종",
+      "full": "세종특별자치시",
+      "kind": "특별자치시",
+      "sido": "세종",
+      "agency": "세종경찰청",
+      "agency_full": "세종특별자치시경찰청",
+      "stations": [],
+      "license": [],
+      "court": "대전지방법원",
+      "prosecutor": "대전지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "세종 안에 운전면허시험장이 없고 공단 안내로 지정 시험장을 확인하지 못해 license 를 비움. 법원은 현재 대전지방법원 관할(세종지방법원은 아직 시행 전)."
+    },
+    {
+      "name": "강원",
+      "full": "강원특별자치도",
+      "kind": "특별자치도",
+      "sido": "강원",
+      "agency": "강원경찰청",
+      "agency_full": "강원특별자치도경찰청",
+      "stations": [],
+      "license": [
+        "춘천운전면허시험장",
+        "강릉운전면허시험장",
+        "원주운전면허시험장",
+        "태백운전면허시험장"
+      ],
+      "court": "춘천지방법원",
+      "prosecutor": "춘천지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "철원군만 의정부지방법원 관할(별표 3)."
+    },
+    {
+      "name": "충북",
+      "full": "충청북도",
+      "kind": "도",
+      "sido": "충북",
+      "agency": "충북경찰청",
+      "agency_full": "충청북도경찰청",
+      "stations": [],
+      "license": [
+        "청주운전면허시험장",
+        "충주운전면허시험장"
+      ],
+      "court": "청주지방법원",
+      "prosecutor": "청주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "충남",
+      "full": "충청남도",
+      "kind": "도",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원",
+      "prosecutor": "대전지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "충남 안 시험장은 예산 1곳."
+    },
+    {
+      "name": "전북",
+      "full": "전북특별자치도",
+      "kind": "특별자치도",
+      "sido": "전북",
+      "agency": "전북경찰청",
+      "agency_full": "전북특별자치도경찰청",
+      "stations": [],
+      "license": [
+        "전북운전면허시험장"
+      ],
+      "court": "전주지방법원",
+      "prosecutor": "전주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "전남",
+      "full": "전남광주통합특별시",
+      "kind": "통합특별시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [],
+      "license": [
+        "전남운전면허시험장",
+        "광양운전면허시험장"
+      ],
+      "court": "광주지방법원",
+      "prosecutor": "광주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도는 전남광주통합특별시가 됨. 전남경찰청 관할은 통합특별시 중 광주경찰청 관할(동구·서구·남구·북구·광산구) 외 지역."
+    },
+    {
+      "name": "경북",
+      "full": "경상북도",
+      "kind": "도",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [],
+      "license": [
+        "문경운전면허시험장",
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원",
+      "prosecutor": "대구지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "경남",
+      "full": "경상남도",
+      "kind": "도",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원·울산지방법원",
+      "prosecutor": "창원지방공소청·울산지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "양산시는 울산지방법원 관할이라 함께 적음."
+    },
+    {
+      "name": "제주",
+      "full": "제주특별자치도",
+      "kind": "특별자치도",
+      "sido": "제주",
+      "agency": "제주경찰청",
+      "agency_full": "제주특별자치도경찰청",
+      "stations": [],
+      "license": [
+        "제주운전면허시험장"
+      ],
+      "court": "제주지방법원",
+      "prosecutor": "제주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814073",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "강릉",
+      "full": "강원특별자치도 강릉시",
+      "kind": "시",
+      "sido": "강원",
+      "agency": "강원경찰청",
+      "agency_full": "강원특별자치도경찰청",
+      "stations": [
+        "강릉경찰서"
+      ],
+      "license": [
+        "강릉운전면허시험장"
+      ],
+      "court": "춘천지방법원 강릉지원",
+      "prosecutor": "춘천지방공소청 강릉지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "거제",
+      "full": "경상남도 거제시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "거제경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원 통영지원",
+      "prosecutor": "창원지방공소청 통영지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "경주",
+      "full": "경상북도 경주시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "경주경찰서"
+      ],
+      "license": [
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 경주지원",
+      "prosecutor": "대구지방공소청 경주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "고양",
+      "full": "경기도 고양시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "고양경찰서",
+        "일산동부경찰서",
+        "일산서부경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원 고양지원",
+      "prosecutor": "의정부지방공소청 고양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "과천",
+      "full": "경기도 과천시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "과천경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안양지원",
+      "prosecutor": "수원지방공소청 안양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "광명",
+      "full": "경기도 광명시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "광명경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안산지원",
+      "prosecutor": "수원지방공소청 안산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "광양",
+      "full": "전남광주통합특별시 광양시",
+      "kind": "시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [
+        "광양경찰서"
+      ],
+      "license": [
+        "광양운전면허시험장"
+      ],
+      "court": "광주지방법원 순천지원",
+      "prosecutor": "광주지방공소청 순천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도 광양시는 전남광주통합특별시 광양시가 됨."
+    },
+    {
+      "name": "구리",
+      "full": "경기도 구리시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "구리경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원 남양주지원",
+      "prosecutor": "의정부지방공소청 남양주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "구미",
+      "full": "경상북도 구미시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "구미경찰서"
+      ],
+      "license": [
+        "문경운전면허시험장",
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 김천지원",
+      "prosecutor": "대구지방공소청 김천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "군산",
+      "full": "전북특별자치도 군산시",
+      "kind": "시",
+      "sido": "전북",
+      "agency": "전북경찰청",
+      "agency_full": "전북특별자치도경찰청",
+      "stations": [
+        "군산경찰서"
+      ],
+      "license": [
+        "전북운전면허시험장"
+      ],
+      "court": "전주지방법원 군산지원",
+      "prosecutor": "전주지방공소청 군산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "군포",
+      "full": "경기도 군포시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "군포경찰서"
+      ],
+      "license": [
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안양지원",
+      "prosecutor": "수원지방공소청 안양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "김천",
+      "full": "경상북도 김천시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "김천경찰서"
+      ],
+      "license": [
+        "문경운전면허시험장",
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 김천지원",
+      "prosecutor": "대구지방공소청 김천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "김포",
+      "full": "경기도 김포시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "김포경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "인천지방법원 부천지원",
+      "prosecutor": "인천지방공소청 부천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=149628071",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "현행(2026. 3. 17. 시행) 별표 3 표시본에는 인천지방법원 줄이 빠져 있어, 직전 시행본(2025. 3. 6.) 별표 3의 \"부천: 부천시·김포시\"와 공소청 명칭 규정 별표의 \"인천지방공소청 부천지청\"으로 확인."
+    },
+    {
+      "name": "김해",
+      "full": "경상남도 김해시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "김해중부경찰서",
+        "김해서부경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원",
+      "prosecutor": "창원지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "나주",
+      "full": "전남광주통합특별시 나주시",
+      "kind": "시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [
+        "나주경찰서"
+      ],
+      "license": [
+        "전남운전면허시험장"
+      ],
+      "court": "광주지방법원",
+      "prosecutor": "광주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도 나주시는 전남광주통합특별시 나주시가 됨."
+    },
+    {
+      "name": "남양주",
+      "full": "경기도 남양주시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "남양주남부경찰서",
+        "남양주북부경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원 남양주지원",
+      "prosecutor": "의정부지방공소청 남양주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "논산",
+      "full": "충청남도 논산시",
+      "kind": "시",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [
+        "논산경찰서"
+      ],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원 논산지원",
+      "prosecutor": "대전지방공소청 논산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "당진",
+      "full": "충청남도 당진시",
+      "kind": "시",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [
+        "당진경찰서"
+      ],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원 서산지원",
+      "prosecutor": "대전지방공소청 서산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "동두천",
+      "full": "경기도 동두천시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "동두천경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원",
+      "prosecutor": "의정부지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "목포",
+      "full": "전남광주통합특별시 목포시",
+      "kind": "시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [
+        "목포경찰서"
+      ],
+      "license": [
+        "전남운전면허시험장"
+      ],
+      "court": "광주지방법원 목포지원",
+      "prosecutor": "광주지방공소청 목포지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도 목포시는 전남광주통합특별시 목포시가 됨."
+    },
+    {
+      "name": "부천",
+      "full": "경기도 부천시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "부천소사경찰서",
+        "부천원미경찰서",
+        "부천오정경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "인천지방법원 부천지원",
+      "prosecutor": "인천지방공소청 부천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=149628071",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "현행(2026. 3. 17. 시행) 별표 3 표시본에는 인천지방법원 줄이 빠져 있어, 직전 시행본(2025. 3. 6.) 별표 3의 \"부천: 부천시·김포시\"와 공소청 명칭 규정 별표의 \"인천지방공소청 부천지청\"으로 확인."
+    },
+    {
+      "name": "사천",
+      "full": "경상남도 사천시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "사천경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원 진주지원",
+      "prosecutor": "창원지방공소청 진주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "서산",
+      "full": "충청남도 서산시",
+      "kind": "시",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [
+        "서산경찰서"
+      ],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원 서산지원",
+      "prosecutor": "대전지방공소청 서산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "성남",
+      "full": "경기도 성남시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "성남수정경찰서",
+        "성남중원경찰서",
+        "분당경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원 성남지원",
+      "prosecutor": "수원지방공소청 성남지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "속초",
+      "full": "강원특별자치도 속초시",
+      "kind": "시",
+      "sido": "강원",
+      "agency": "강원경찰청",
+      "agency_full": "강원특별자치도경찰청",
+      "stations": [
+        "속초경찰서"
+      ],
+      "license": [
+        "강릉운전면허시험장"
+      ],
+      "court": "춘천지방법원 속초지원",
+      "prosecutor": "춘천지방공소청 속초지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "수원",
+      "full": "경기도 수원시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "수원장안경찰서",
+        "수원영통경찰서",
+        "수원권선경찰서",
+        "수원팔달경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원",
+      "prosecutor": "수원지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "순천",
+      "full": "전남광주통합특별시 순천시",
+      "kind": "시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [
+        "순천경찰서"
+      ],
+      "license": [
+        "광양운전면허시험장"
+      ],
+      "court": "광주지방법원 순천지원",
+      "prosecutor": "광주지방공소청 순천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도 순천시는 전남광주통합특별시 순천시가 됨."
+    },
+    {
+      "name": "시흥",
+      "full": "경기도 시흥시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "시흥경찰서"
+      ],
+      "license": [
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안산지원",
+      "prosecutor": "수원지방공소청 안산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "아산",
+      "full": "충청남도 아산시",
+      "kind": "시",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [
+        "아산경찰서"
+      ],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원 천안지원",
+      "prosecutor": "대전지방공소청 천안지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "안동",
+      "full": "경상북도 안동시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "안동경찰서"
+      ],
+      "license": [
+        "문경운전면허시험장",
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 안동지원",
+      "prosecutor": "대구지방공소청 안동지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "안산",
+      "full": "경기도 안산시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "안산단원경찰서",
+        "안산상록경찰서"
+      ],
+      "license": [
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안산지원",
+      "prosecutor": "수원지방공소청 안산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "안성",
+      "full": "경기도 안성시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "안성경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원 평택지원",
+      "prosecutor": "수원지방공소청 평택지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "안양",
+      "full": "경기도 안양시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "안양동안경찰서",
+        "안양만안경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안양지원",
+      "prosecutor": "수원지방공소청 안양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "양산",
+      "full": "경상남도 양산시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "양산경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "울산지방법원",
+      "prosecutor": "울산지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "양주",
+      "full": "경기도 양주시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "양주경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원",
+      "prosecutor": "의정부지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "여수",
+      "full": "전남광주통합특별시 여수시",
+      "kind": "시",
+      "sido": "전남",
+      "agency": "전남경찰청",
+      "agency_full": "전남경찰청",
+      "stations": [
+        "여수경찰서"
+      ],
+      "license": [
+        "광양운전면허시험장"
+      ],
+      "court": "광주지방법원 순천지원",
+      "prosecutor": "광주지방공소청 순천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "2026년 행정통합으로 옛 전라남도 여수시는 전남광주통합특별시 여수시가 됨."
+    },
+    {
+      "name": "여주",
+      "full": "경기도 여주시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "여주경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 여주지원",
+      "prosecutor": "수원지방공소청 여주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "영주",
+      "full": "경상북도 영주시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "영주경찰서"
+      ],
+      "license": [
+        "문경운전면허시험장",
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 안동지원",
+      "prosecutor": "대구지방공소청 안동지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "오산",
+      "full": "경기도 오산시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "오산경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원",
+      "prosecutor": "수원지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "용인",
+      "full": "경기도 용인시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "용인동부경찰서",
+        "용인서부경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원",
+      "prosecutor": "수원지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "원주",
+      "full": "강원특별자치도 원주시",
+      "kind": "시",
+      "sido": "강원",
+      "agency": "강원경찰청",
+      "agency_full": "강원특별자치도경찰청",
+      "stations": [
+        "원주경찰서"
+      ],
+      "license": [
+        "원주운전면허시험장"
+      ],
+      "court": "춘천지방법원 원주지원",
+      "prosecutor": "춘천지방공소청 원주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "의왕",
+      "full": "경기도 의왕시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "의왕경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 안양지원",
+      "prosecutor": "수원지방공소청 안양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "의정부",
+      "full": "경기도 의정부시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "의정부경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원",
+      "prosecutor": "의정부지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "이천",
+      "full": "경기도 이천시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "이천경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원 여주지원",
+      "prosecutor": "수원지방공소청 여주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "익산",
+      "full": "전북특별자치도 익산시",
+      "kind": "시",
+      "sido": "전북",
+      "agency": "전북경찰청",
+      "agency_full": "전북특별자치도경찰청",
+      "stations": [
+        "익산경찰서"
+      ],
+      "license": [
+        "전북운전면허시험장"
+      ],
+      "court": "전주지방법원 군산지원",
+      "prosecutor": "전주지방공소청 군산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "전주",
+      "full": "전북특별자치도 전주시",
+      "kind": "시",
+      "sido": "전북",
+      "agency": "전북경찰청",
+      "agency_full": "전북특별자치도경찰청",
+      "stations": [
+        "전주완산경찰서",
+        "전주덕진경찰서"
+      ],
+      "license": [
+        "전북운전면허시험장"
+      ],
+      "court": "전주지방법원",
+      "prosecutor": "전주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "제천",
+      "full": "충청북도 제천시",
+      "kind": "시",
+      "sido": "충북",
+      "agency": "충북경찰청",
+      "agency_full": "충청북도경찰청",
+      "stations": [
+        "제천경찰서"
+      ],
+      "license": [
+        "충주운전면허시험장"
+      ],
+      "court": "청주지방법원 제천지원",
+      "prosecutor": "청주지방공소청 제천지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "진주",
+      "full": "경상남도 진주시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "진주경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원 진주지원",
+      "prosecutor": "창원지방공소청 진주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "창원",
+      "full": "경상남도 창원시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "창원중부경찰서",
+        "창원서부경찰서",
+        "마산중부경찰서",
+        "마산동부경찰서",
+        "진해경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원·창원지방법원 마산지원",
+      "prosecutor": "창원지방공소청·창원지방공소청 마산지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ],
+      "note": "의창구·성산구·진해구는 창원지방법원 본원, 마산합포구·마산회원구는 마산지원 관할(별표 3)."
+    },
+    {
+      "name": "천안",
+      "full": "충청남도 천안시",
+      "kind": "시",
+      "sido": "충남",
+      "agency": "충남경찰청",
+      "agency_full": "충청남도경찰청",
+      "stations": [
+        "천안서북경찰서",
+        "천안동남경찰서"
+      ],
+      "license": [
+        "예산운전면허시험장"
+      ],
+      "court": "대전지방법원 천안지원",
+      "prosecutor": "대전지방공소청 천안지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "청주",
+      "full": "충청북도 청주시",
+      "kind": "시",
+      "sido": "충북",
+      "agency": "충북경찰청",
+      "agency_full": "충청북도경찰청",
+      "stations": [
+        "청주흥덕경찰서",
+        "청주상당경찰서",
+        "청주청원경찰서"
+      ],
+      "license": [
+        "청주운전면허시험장"
+      ],
+      "court": "청주지방법원",
+      "prosecutor": "청주지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "춘천",
+      "full": "강원특별자치도 춘천시",
+      "kind": "시",
+      "sido": "강원",
+      "agency": "강원경찰청",
+      "agency_full": "강원특별자치도경찰청",
+      "stations": [
+        "춘천경찰서"
+      ],
+      "license": [
+        "춘천운전면허시험장"
+      ],
+      "court": "춘천지방법원",
+      "prosecutor": "춘천지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "충주",
+      "full": "충청북도 충주시",
+      "kind": "시",
+      "sido": "충북",
+      "agency": "충북경찰청",
+      "agency_full": "충청북도경찰청",
+      "stations": [
+        "충주경찰서"
+      ],
+      "license": [
+        "충주운전면허시험장"
+      ],
+      "court": "청주지방법원 충주지원",
+      "prosecutor": "청주지방공소청 충주지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "통영",
+      "full": "경상남도 통영시",
+      "kind": "시",
+      "sido": "경남",
+      "agency": "경남경찰청",
+      "agency_full": "경상남도경찰청",
+      "stations": [
+        "통영경찰서"
+      ],
+      "license": [
+        "마산운전면허시험장"
+      ],
+      "court": "창원지방법원 통영지원",
+      "prosecutor": "창원지방공소청 통영지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "파주",
+      "full": "경기도 파주시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "파주경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원 고양지원",
+      "prosecutor": "의정부지방공소청 고양지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "평택",
+      "full": "경기도 평택시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "평택경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장"
+      ],
+      "court": "수원지방법원 평택지원",
+      "prosecutor": "수원지방공소청 평택지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "포천",
+      "full": "경기도 포천시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기북부경찰청",
+      "agency_full": "경기도북부경찰청",
+      "stations": [
+        "포천경찰서"
+      ],
+      "license": [
+        "의정부운전면허시험장"
+      ],
+      "court": "의정부지방법원",
+      "prosecutor": "의정부지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "포항",
+      "full": "경상북도 포항시",
+      "kind": "시",
+      "sido": "경북",
+      "agency": "경북경찰청",
+      "agency_full": "경상북도경찰청",
+      "stations": [
+        "포항북부경찰서",
+        "포항남부경찰서"
+      ],
+      "license": [
+        "포항운전면허시험장"
+      ],
+      "court": "대구지방법원 포항지원",
+      "prosecutor": "대구지방공소청 포항지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "하남",
+      "full": "경기도 하남시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "하남경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원 성남지원",
+      "prosecutor": "수원지방공소청 성남지청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    },
+    {
+      "name": "화성",
+      "full": "경기도 화성시",
+      "kind": "시",
+      "sido": "경기",
+      "agency": "경기남부경찰청",
+      "agency_full": "경기도남부경찰청",
+      "stations": [
+        "화성서부경찰서",
+        "화성동탄경찰서"
+      ],
+      "license": [
+        "용인운전면허시험장",
+        "안산운전면허시험장"
+      ],
+      "court": "수원지방법원",
+      "prosecutor": "수원지방공소청",
+      "src": [
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169814079",
+        "https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&bcstIdx2=81",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=162409761",
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169911657"
+      ]
+    }
+  ],
+  "unverified": [
+    "세종 license: 세종특별자치시 안에 시험장이 없고, 공단의 지정 안내를 확인하지 못해 비움(인접: 대전·청주·예산 시험장).",
+    "agency 줄임 이름(서울경찰청, 경기남부경찰청 등): 경찰청 누리집(police.go.kr)이 열리지 않아 누리집 표기로는 확인하지 못함. 정식 명칭(agency_full)은 별표 1로 확인.",
+    "경기남부경찰청·경기북부경찰청 누리집의 관할 안내는 열어 보지 않음. 남부·북부 구분은 직제 시행규칙 별표 2의 소속 경찰서 배열로 확인.",
+    "부천·김포 court: 현행 시행본 별표 3 PDF에 인천지방법원 줄이 없어 직전 시행본(2025. 3. 6.)과 공소청 명칭 규정으로 확인(대법원 누리집 관할 검색은 확인하지 못함).",
+    "license 중 시험장이 없는 시의 배정은 공단 안내가 아니라 위 notes 의 기준에 따른 것."
+  ]
+}
