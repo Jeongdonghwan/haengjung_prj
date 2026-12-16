@@ -21,7 +21,7 @@ export const homeMetadata: Metadata = {
   ...shareMeta('home', `${BRAND} 음주운전 면허취소 구제`, { title: HOME_TITLE, description: HOME_DESC, url: '/' }),
 };
 
-const FAQ = [
+export const FAQ = [
   { q: '행정사와 변호사는 무엇이 다른가요?', a: '면허취소와 면허정지 같은 행정처분에 대한 이의신청과 행정심판 서류는 행정사가 맡는 일입니다. 벌금과 징역 같은 형사 사건의 변론은 변호사만 할 수 있어요. 저희는 행정사사무소이므로 면허 구제 절차를 맡고, 형사 재판이 걸린 부분은 변호사 상담을 받으시도록 안내합니다.' },
   { q: '이의신청과 행정심판은 언제까지 해야 하나요?', a: '이의신청은 처분을 받은 날부터 60일 안에 주소지를 관할하는 시·도경찰청에 내야 합니다. 행정심판은 처분이 있음을 안 날부터 90일 안에 중앙행정심판위원회에 청구해요. 기한이 지나면 다툴 수 없으므로 통지서를 받은 날짜부터 확인합니다.' },
   { q: '혼자 이의신청서를 내도 되나요?', a: '이의신청과 행정심판은 본인이 직접 할 수 있는 절차입니다. 다만 생계 사정과 운전이 필요한 이유를 어떤 자료로 보여 주느냐에 따라 받아들여지는 무게가 달라져요. 저희는 그 서류의 작성과 제출을 맡습니다.' },
@@ -47,6 +47,7 @@ export function Home() {
 
   return (
     <main className="home">
+      <Link className="sian" href="/sian-b/" prefetch={false}>시안 B 보기 (밝은 버전)</Link>
       <JsonLd data={[faqJsonLd(FAQ), itemListJsonLd(top.length ? top.map((p) => ({ name: p.kw, path: pageEncodedPath(p) })) : SVC_ORDER.map((k) => ({ name: SVC[k].name, path: `/service/${encodeURIComponent(k)}/` })))]} />
 
       <section className="hm-hero">
