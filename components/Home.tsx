@@ -8,7 +8,7 @@ import { getQnas, qnaPath } from '../lib/qna';
 import { BRAND, CONTACT, shareMeta, tel } from '../lib/site';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
 import { ADMIN_CASES, CASES, CASE_NOTE, REVIEWS } from '../lib/photos';
-import { Actions, CaseCard, CaseNote, IconArrow, Inquiry, JsonLd, SectionHead } from './Common';
+import { Actions, CaseCard, CaseNote, IconArrow, Inquiry, JsonLd, SectionHead, Sian } from './Common';
 
 // title·description: 검색되는 말(seo-meta). 전국 영업이라 지역 대신 절차 이름을 넣는다
 const HOME_TITLE = `음주운전 면허취소 구제·행정심판·이의신청 | ${BRAND}`;
@@ -47,7 +47,7 @@ export function Home() {
 
   return (
     <main className="home">
-      <Link className="sian" href="/sian-b/" prefetch={false}>시안 B 보기 (밝은 버전)</Link>
+      <Sian now="A" />
       <JsonLd data={[faqJsonLd(FAQ), itemListJsonLd(top.length ? top.map((p) => ({ name: p.kw, path: pageEncodedPath(p) })) : SVC_ORDER.map((k) => ({ name: SVC[k].name, path: `/service/${encodeURIComponent(k)}/` })))]} />
 
       <section className="hm-hero">

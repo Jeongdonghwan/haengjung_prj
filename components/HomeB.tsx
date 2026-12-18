@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { SVC, SVC_ORDER, WAYS, PREP, BANDS } from '../lib/svc';
 import { BRAND, CONTACT, tel } from '../lib/site';
 import { ADMIN_CASES, REVIEWS } from '../lib/photos';
-import { Actions, CaseCard, CaseNote, IconArrow, Inquiry } from './Common';
+import { Actions, CaseCard, CaseNote, IconArrow, Inquiry, Sian } from './Common';
 import { FAQ } from './Home';
 
 const Head = ({ eye, title, sub }: { eye: string; title: string; sub?: string }) => (
@@ -14,7 +14,7 @@ const Head = ({ eye, title, sub }: { eye: string; title: string; sub?: string })
 export function HomeB() {
   return (
     <main className="hb">
-      <Link className="sian" href="/" prefetch={false}>시안 A 보기 (어두운 버전)</Link>
+      <Sian now="B" />
 
       <section className="hb-hero">
         <div className="wrap hb-hero-in">
