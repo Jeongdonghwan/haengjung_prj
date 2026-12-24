@@ -3,11 +3,14 @@
 사이트(정적 파일)와 같은 서버에서 돈다. nginx 가 /api/inquiry 로 시작하는 주소를 127.0.0.1:PORT 로 넘긴다(X-Real-IP 붙여서).
   POST /api/inquiry        {message, phone, website(허니팟)} → DATA 파일에 한 줄(JSON)로 쌓는다
   GET  /api/inquiry/admin  어드민 목록 (Basic 인증: 아이디 admin, 비밀번호 = ADMIN_PW)
+  POST /api/inquiry/admin/password  어드민 화면의 비밀번호 변경 칸(new, new2) → DATA 옆 admin_pw.json 에 해시로 저장. 이 파일이 있으면 ADMIN_PW 대신 쓴다
+     (비밀번호를 잊으면 서버에서 admin_pw.json 을 지운다 → /etc/seulgi-inquiry.env 의 ADMIN_PW 로 돌아간다)
 설정은 /etc/seulgi-inquiry.env (systemd EnvironmentFile):
   ADMIN_PW=<비밀번호 — 없으면 어드민이 열리지 않는다>   PORT=8321   DATA=/var/lib/seulgi-inquiry/inquiries.jsonl
 자체 점검: python3 inquiry.py --test
 """
-import base64, hmac, html, json, os, re, sys, time
+import base64, hashlib, hmac, html, json, os, re, sys, time
+from urllib.parse import parse_qs, urlsplit
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 MAX_BYTES = 600
@@ -27,11 +30,11 @@ def check(body):
     return None
 
 
-def limited(ip, now=None):
+def limited(ip, now=None, per=PER_IP):
     now = now or time.time()
     recent = [t for t in _hits.get(ip, []) if now - t < WINDOW]
-    _hits[ip] = recent if len(recent) >= PER_IP else recent + [now]
-    return len(recent) >= PER_IP
+    _hits[ip] = recent if len(recent) >= per else recent + [now]
+    return len(recent) >= per
 
 
 def save(body, ip, now=None):
@@ -54,19 +57,42 @@ def rows(today=None):
     return keep[::-1]
 
 
+PW_FILE = lambda: os.path.join(os.path.dirname(DATA()) or '.', 'admin_pw.json')
+PW_MIN = 8
+_kdf = lambda pw, salt: hashlib.pbkdf2_hmac('sha256', pw.encode(), salt, 200_000).hex()
+
+
+def set_pw(new):
+    """어드민에서 바꾼 비밀번호를 해시로 저장. 문제 있으면 오류 문구, 없으면 None."""
+    if len(new) < PW_MIN: return f'비밀번호는 {PW_MIN}자 이상이어야 합니다.'
+    if ':' in new or not new.isascii(): return '영문·숫자·기호만 쓸 수 있습니다(콜론 제외).'   # Basic 인증이 깨지는 글자
+    salt = os.urandom(16)
+    tmp = PW_FILE() + '.tmp'
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, 'w') as f: json.dump({'salt': salt.hex(), 'hash': _kdf(new, salt)}, f)
+    os.replace(tmp, PW_FILE())
+    return None
+
+
 def authed(header):
-    pw = os.environ.get('ADMIN_PW', '')
     try: user, _, got = base64.b64decode((header or '').split(' ', 1)[1]).decode().partition(':')
     except Exception: return False
-    return bool(pw) and user == 'admin' and hmac.compare_digest(got, pw)
+    if user != 'admin': return False
+    try: saved = json.load(open(PW_FILE()))
+    except FileNotFoundError: saved = None
+    if saved: return hmac.compare_digest(_kdf(got, bytes.fromhex(saved['salt'])), saved['hash'])
+    pw = os.environ.get('ADMIN_PW', '')
+    return bool(pw) and hmac.compare_digest(got, pw)
 
 
-def page(rs):
+def page(rs, note=''):
     e = html.escape
     body = ''.join(f"<tr><td>{e(r['t'])}</td><td><a href='tel:{e(r['phone'])}'>{e(r['phone'])}</a></td><td>{e(r['message'])}</td></tr>" for r in rs)
     return ("<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>상담 신청 목록</title>"
-            "<style>body{font:15px/1.6 system-ui,sans-serif;margin:24px;color:#0d1b36}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e5e9f0;padding:10px;text-align:left;vertical-align:top}th{background:#0d1b36;color:#fff}td:first-child,td:nth-child(2){white-space:nowrap}</style>"
-            f"<h1>상담 신청 {len(rs)}건</h1><table><tr><th>접수</th><th>연락처</th><th>내용</th></tr>{body}</table>")
+            "<style>body{font:15px/1.6 system-ui,sans-serif;margin:24px;color:#0d1b36}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e5e9f0;padding:10px;text-align:left;vertical-align:top}th{background:#0d1b36;color:#fff}td:first-child,td:nth-child(2){white-space:nowrap}form{margin-top:40px;display:grid;gap:8px;max-width:320px}input,button{font:inherit;padding:9px}.note{font-weight:700;color:#c8161d}</style>"
+            f"<h1>상담 신청 {len(rs)}건</h1>{f'<p class=note>{e(note)}</p>' if note else ''}<table><tr><th>접수</th><th>연락처</th><th>내용</th></tr>{body}</table>"
+            f"<form method=post action=/api/inquiry/admin/password><b>비밀번호 변경</b><input type=password name=new placeholder='새 비밀번호 ({PW_MIN}자 이상)' minlength={PW_MIN} required autocomplete=new-password>"
+            "<input type=password name=new2 placeholder='새 비밀번호 다시' required autocomplete=new-password><button>바꾸기</button><small>바꾸면 로그인 창이 다시 뜹니다. 아이디 admin, 새 비밀번호로 들어오세요.</small></form>")
 
 
 class H(BaseHTTPRequestHandler):
@@ -76,13 +102,33 @@ class H(BaseHTTPRequestHandler):
         for k, v in (('Content-Type', ctype), ('Content-Length', str(len(data))), ('Cache-Control', 'no-store'), *extra): self.send_header(k, v)
         self.end_headers(); self.wfile.write(data)
 
+    def _ip(self): return self.headers.get('X-Real-IP') or self.client_address[0]
+
+    def _admin(self):
+        """어드민 인증. 통과하면 True, 아니면 응답을 보내고 False. 틀린 비밀번호는 IP 하나당 10분에 10번까지."""
+        h = self.headers.get('Authorization')
+        if authed(h): return True
+        if h and limited('pw:' + self._ip(), per=10): self._out(429, {'ok': False})
+        else: self._out(401, {'ok': False}, extra=(('WWW-Authenticate', 'Basic realm="admin"'),))
+        return False
+
+    def _html(self, note=''): self._out(200, page(rows(), note).encode(), 'text/html; charset=utf-8')
+
     def do_GET(self):
         if self.path.split('?')[0].rstrip('/') != '/api/inquiry/admin': return self._out(404, {'ok': False})
-        if not authed(self.headers.get('Authorization')):
-            return self._out(401, {'ok': False}, extra=(('WWW-Authenticate', 'Basic realm="admin"'),))
-        self._out(200, page(rows()).encode(), 'text/html; charset=utf-8')
+        if self._admin(): self._html()
+
+    def _password(self):
+        if not self._admin(): return
+        # 다른 사이트가 몰래 보낸 요청은 막는다(브라우저가 Basic 인증을 자동으로 붙이므로)
+        if urlsplit(self.headers.get('Origin') or '').netloc != self.headers.get('Host'): return self._out(403, {'ok': False})
+        try: f = parse_qs(self.rfile.read(min(int(self.headers.get('Content-Length') or 0), 2000)).decode())
+        except Exception: f = {}
+        new, new2 = f.get('new', [''])[0], f.get('new2', [''])[0]
+        self._html('두 칸의 비밀번호가 다릅니다.' if new != new2 else set_pw(new) or '비밀번호를 바꿨습니다. 다음부터 새 비밀번호로 들어오세요.')
 
     def do_POST(self):
+        if self.path.split('?')[0] == '/api/inquiry/admin/password': return self._password()
         if self.path.split('?')[0] != '/api/inquiry': return self._out(404, {'ok': False})
         try:
             n = int(self.headers.get('Content-Length') or 0)
@@ -91,7 +137,7 @@ class H(BaseHTTPRequestHandler):
         if not isinstance(body, dict): return self._out(400, {'ok': False})
         if body.get('website'): return self._out(200, {'ok': True})   # 허니팟: 받은 척만
         if check(body): return self._out(400, {'ok': False, 'error': check(body)})
-        ip = self.headers.get('X-Real-IP') or self.client_address[0]
+        ip = self._ip()
         if limited(ip): return self._out(429, {'ok': False})
         save(body, ip)
         self._out(200, {'ok': True})
@@ -112,6 +158,12 @@ def test():
     assert authed(ok) and not authed('Basic ' + base64.b64encode(b'admin:x').decode()) and not authed(None)
     os.environ['ADMIN_PW'] = ''; assert not authed('Basic ' + base64.b64encode(b'admin:').decode())   # 비밀번호 미설정이면 닫힘
     assert [limited('9.9.9.9', 100.0) for _ in range(4)] == [False, False, False, True]
+    # 비밀번호 변경: 짧으면 거절, 바꾸면 새 것만 통하고 env 의 옛 것은 막힌다, 파일을 지우면 env 로 돌아간다
+    os.environ['ADMIN_PW'] = 'pw'; b64 = lambda x: 'Basic ' + base64.b64encode(('admin:' + x).encode()).decode()
+    assert set_pw('short') and set_pw('with:colon1') and not os.path.exists(PW_FILE())
+    assert set_pw('newpass123') is None and authed(b64('newpass123')) and not authed(ok) and 'newpass123' not in open(PW_FILE()).read()
+    os.remove(PW_FILE()); assert authed(ok)
+    assert 'admin/password' in page([]) and '&lt;x&gt;' in page([], '<x>')
     print('ok')
 
 
