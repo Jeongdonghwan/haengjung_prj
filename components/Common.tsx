@@ -34,11 +34,6 @@ export const CaseCard = ({ c, kw, lazy = true }: { c: Case; kw?: string; lazy?: 
     <figcaption><small>{c.strategy}</small><b>{c.outcome}</b></figcaption>
   </figure>
 );
-// 시안 전환 버튼 — 시안을 정하면 지운다
-const SIAN = [['A', '/', '어두운 남색'], ['B', '/sian-b/', '밝은'], ['C', '/sian-c/', '검정·빨강']] as const;
-export const Sian = ({ now }: { now: 'A' | 'B' | 'C' }) => (
-  <nav className="sian" aria-label="시안 전환">{SIAN.filter(([k]) => k !== now).map(([k, href, tone]) => <a key={k} href={href}>시안 {k} 보기 ({tone})</a>)}</nav>
-);
 export const CaseNote = () => <p className="note">※ {CASE_NOTE}</p>;
 
 // 하위 페이지 머리 — 짙은 남색 면(도시 야경 사진 위)
