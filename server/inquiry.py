@@ -98,25 +98,79 @@ def logged_in(cookie, now=None):
     return bool(m) and _sessions.get(m.group(1), 0) > (now or time.time())
 
 
-CSS = ("<style>body{font:15px/1.6 system-ui,sans-serif;margin:24px;color:#111114}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e5e9f0;padding:10px;text-align:left;vertical-align:top}"
-       "th{background:#111114;color:#fff}td:first-child,td:nth-child(2){white-space:nowrap}form{display:grid;gap:8px;max-width:320px}input,button{font:inherit;padding:10px}button{background:#111114;color:#fff;border:0;cursor:pointer}"
-       ".note{font-weight:700;color:#c8161d}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.top form{display:block}.login{margin:12vh auto 0}.pw{margin-top:40px}</style>")
-HEAD = "<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>상담 신청 어드민</title>" + CSS
+CSS = """<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.6 Pretendard,-apple-system,'Segoe UI','Malgun Gothic',sans-serif;color:#111114;background:#f4f4f6}
+a{color:inherit}h1,h2,p{margin:0}
+input{width:100%;padding:12px 14px;font:inherit;font-size:16px;color:inherit;background:#fff;border:1px solid #d9d9de;border-radius:4px}
+input:focus{outline:2px solid #c8161d;outline-offset:0}
+button{padding:12px 18px;font:inherit;font-weight:700;color:#fff;background:#c8161d;border:0;border-radius:4px;cursor:pointer}
+button:hover{background:#9d0f15}
+.note{padding:11px 14px;font-size:14.5px;font-weight:600;color:#9d0f15;background:#fdecec;border-left:3px solid #c8161d}
+.dark{min-height:100vh;display:grid;place-items:center;padding:24px;background:#0b0b0c;color:#fff}
+.login{width:100%;max-width:380px;display:grid;gap:14px;padding:36px 30px;background:#161616;border:1px solid #2c2c2e;border-radius:4px}
+.login small{font-size:12px;font-weight:700;letter-spacing:.14em;color:#c8161d}
+.login h1{margin:-8px 0 10px;font-size:25px;letter-spacing:-.03em}
+.login label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:#b9b9be}
+.login input{color:#fff;background:#0b0b0c;border-color:#3a3a3d}
+.login button{margin-top:6px;padding:14px;font-size:16px}
+.login .note{color:#ff8a8e;background:#2a1113}
+.bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;background:#0b0b0c;color:#fff}
+.bar b{font-size:17px;letter-spacing:-.02em}.bar b span{color:#c8161d}
+.bar nav{display:flex;align-items:center;gap:18px;font-size:14px}
+.bar a{color:#c9c9ce;text-decoration:none}.bar a:hover{color:#fff}
+.bar button{padding:8px 14px;font-size:14px;background:transparent;border:1px solid #3a3a3d}.bar button:hover{background:#1c1c1e}
+main{max-width:1180px;margin:0 auto;padding:32px 28px 80px;display:grid;gap:22px}
+.sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.sum h1{white-space:nowrap}.sum h1{font-size:27px;letter-spacing:-.03em}.sum h1 em{font-style:normal;color:#c8161d}.sum span{font-size:14px;color:#77777e}
+.box{background:#fff;border:1px solid #e4e4e7;border-radius:4px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th{padding:12px 16px;font-size:13px;font-weight:700;text-align:left;color:#66666c;background:#fafafb;border-bottom:1px solid #e4e4e7;white-space:nowrap}
+td{padding:15px 16px;vertical-align:top;border-bottom:1px solid #efeff1}
+tr:last-child td{border-bottom:0}tbody tr:hover{background:#fafafb}
+.t{white-space:nowrap;font-size:13.5px;color:#77777e;font-variant-numeric:tabular-nums}
+.who{white-space:nowrap;font-weight:700}
+.tel{white-space:nowrap;font-weight:700;color:#c8161d;text-decoration:none;font-variant-numeric:tabular-nums}.tel:hover{text-decoration:underline}
+.kind{display:inline-block;padding:2px 8px;font-size:12.5px;font-weight:700;white-space:nowrap;color:#9d0f15;background:#fdecec;border-radius:3px}
+.msg{min-width:220px;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{padding:64px 20px;text-align:center;color:#77777e}
+details.box{overflow:visible}summary{padding:15px 18px;font-weight:700;cursor:pointer}
+.pw{display:grid;gap:10px;max-width:360px;padding:4px 18px 20px}.pw button{justify-self:start}
+@media(max-width:720px){.bar{padding:12px 16px}main{padding:22px 14px 60px}.bar nav a{display:none}
+ thead{display:none}table,tbody,tr,td{display:block}tr{padding:14px 16px;border-bottom:1px solid #efeff1}tr:last-child{border-bottom:0}
+ td{padding:0;border:0}td.t{float:right}td.who,td.k{display:inline-block;margin-right:8px}td.msg{margin-top:8px;min-width:0}td.p{margin-top:4px}.tel{font-size:17px}}
+</style>"""
+HEAD = "<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>상담 신청 어드민 | 행정사사무소 슬기</title>" + CSS
 
 
 def login_page(note=''):
-    return (HEAD + "<form class=login method=post action=/api/inquiry/admin/login><h1>상담 신청 어드민</h1>"
+    return (HEAD + "<body class=dark><form class=login method=post action=/api/inquiry/admin/login><small>ADMIN</small><h1>행정사사무소 슬기<br>상담 신청 관리</h1>"
             + (f"<p class=note>{html.escape(note)}</p>" if note else '')
-            + "<input name=user placeholder=아이디 value=admin required autocomplete=username><input type=password name=pw placeholder=비밀번호 required autofocus autocomplete=current-password><button>로그인</button></form>")
+            + "<label>아이디<input name=user value=admin required autocomplete=username></label>"
+            "<label>비밀번호<input type=password name=pw required autofocus autocomplete=current-password></label><button>로그인</button></form>")
+
+
+def split_msg(m):
+    """사이트 폼이 보내는 '이름 ○ / 유형 / 내용' 을 (이름, 유형, 내용)으로. 그 꼴이 아니면 내용만."""
+    a = m.split(' / ', 2)
+    return (a[0][3:], a[1], a[2]) if len(a) == 3 and a[0].startswith('이름 ') else ('', '', m)
 
 
 def page(rs, note=''):
     e = html.escape
-    body = ''.join(f"<tr><td>{e(r['t'])}</td><td><a href='tel:{e(r['phone'])}'>{e(r['phone'])}</a></td><td>{e(r['message'])}</td></tr>" for r in rs)
-    return (HEAD + f"<div class=top><h1>상담 신청 {len(rs)}건</h1><form method=post action=/api/inquiry/admin/logout><button>로그아웃</button></form></div>"
-            f"{f'<p class=note>{e(note)}</p>' if note else ''}<table><tr><th>접수</th><th>연락처</th><th>내용</th></tr>{body}</table>"
-            f"<form class=pw method=post action=/api/inquiry/admin/password><b>비밀번호 변경</b><input type=password name=new placeholder='새 비밀번호 ({PW_MIN}자 이상)' minlength={PW_MIN} required autocomplete=new-password>"
-            "<input type=password name=new2 placeholder='새 비밀번호 다시' required autocomplete=new-password><button>바꾸기</button></form>")
+    def tr(r):
+        who, kind, msg = split_msg(r['message'])
+        return (f"<tr><td class=t>{e(r['t'])}</td><td class=who>{e(who)}</td><td class=p><a class=tel href='tel:{e(r['phone'])}'>{e(r['phone'])}</a></td>"
+                f"<td class=k>{f'<span class=kind>{e(kind)}</span>' if kind else ''}</td><td class=msg>{e(msg)}</td></tr>")
+    today = sum(r['t'][:10] == time.strftime('%Y-%m-%d') for r in rs)
+    table = (f"<table><thead><tr><th>접수</th><th>이름</th><th>연락처</th><th>처분유형</th><th>내용</th></tr></thead><tbody>{''.join(map(tr, rs))}</tbody></table>"
+             if rs else "<p class=empty>아직 들어온 상담 신청이 없습니다.</p>")
+    return (HEAD + "<body><header class=bar><b>행정사사무소 슬기 <span>상담 신청</span></b><nav><a href=/ target=_blank rel=noopener>사이트 보기</a>"
+            "<form method=post action=/api/inquiry/admin/logout><button>로그아웃</button></form></nav></header><main>"
+            f"<div class=sum><h1>상담 신청 <em>{len(rs)}</em>건</h1><span>오늘 {today}건 · 최근 접수 순 · 1년 지나면 자동 삭제</span></div>"
+            f"{f'<p class=note>{e(note)}</p>' if note else ''}<div class=box>{table}</div>"
+            f"<details class=box{' open' if note else ''}><summary>비밀번호 변경</summary><form class=pw method=post action=/api/inquiry/admin/password>"
+            f"<input type=password name=new placeholder='새 비밀번호 ({PW_MIN}자 이상)' minlength={PW_MIN} required autocomplete=new-password>"
+            "<input type=password name=new2 placeholder='새 비밀번호 다시' required autocomplete=new-password><button>바꾸기</button></form></details></main>")
 
 
 class H(BaseHTTPRequestHandler):
@@ -199,6 +253,7 @@ def test():
     # 로그인 쿠키: 발급한 것만, 기한 안에만 통한다
     tok = login(1000.0)
     assert logged_in(f'a=1; sid={tok}', 1001.0) and not logged_in(f'sid={tok}', 1000.0 + SESSION_HOURS * 3600 + 1) and not logged_in('sid=nope') and not logged_in(None)
+    assert split_msg('이름 김 / 면허취소 / 0.09 / 어제') == ('김', '면허취소', '0.09 / 어제') and split_msg('그냥 글') == ('', '', '그냥 글')
     assert 'admin/login' in login_page() and '&lt;x&gt;' in login_page('<x>')
     assert 'admin/password' in page([]) and '&lt;x&gt;' in page([], '<x>')
     print('ok')
