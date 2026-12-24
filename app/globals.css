@@ -662,3 +662,11 @@ main.hc + .site-footer { border-top: 1px solid var(--c-ln); }
   .hc .actions .btn-call b { font-size: 20px; white-space: nowrap; }
   .hc-specs dd { white-space: nowrap; font-size: 16px; }
 }
+
+/* 상담 신청 접수 확인 창 */
+.inq-done { width: min(400px, calc(100vw - 40px)); padding: 34px 28px 26px; text-align: center; color: var(--ink); background: #fff; border: 0; border-top: 4px solid var(--blue); border-radius: 4px; box-shadow: 0 24px 60px rgba(0, 0, 0, .4); }
+.inq-done::backdrop { background: rgba(0, 0, 0, .6); }
+.inq-done b { display: block; font-size: 21px; letter-spacing: -.03em; }
+.inq-done p { margin: 10px 0 14px; font-size: 15.5px; color: var(--muted); }
+.inq-done a { font-family: var(--mono); font-size: 22px; font-weight: 800; color: var(--blue); text-decoration: none; }
+.inq-done button { width: 100%; margin-top: 22px; padding: 14px; font: inherit; font-size: 16px; font-weight: 700; color: #fff; background: var(--ink); border: 0; border-radius: 4px; cursor: pointer; }
