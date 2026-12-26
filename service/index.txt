@@ -1,4 +1,4 @@
-3:I[2972,["972","static/chunks/972-cc9b42d7397369cf.js","121","static/chunks/app/service/page-0455442601af49b2.js"],""]
+3:I[2972,["972","static/chunks/972-cc9b42d7397369cf.js","121","static/chunks/app/service/page-84c1de3afe06fa0a.js"],""]
 4:I[4707,[],""]
 5:I[6423,[],""]
 6:I[2146,["972","static/chunks/972-cc9b42d7397369cf.js","185","static/chunks/app/layout-defd777551d3ac92.js"],"default"]
